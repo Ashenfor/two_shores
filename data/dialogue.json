@@ -1,0 +1,365 @@
+{
+	"_comment": "All the game's lines, written by Ashenfor. 'rynka' lines only show in the reflection; 'memory' lines are the spectral scenes' lines.",
+	"rynka_first_meeting": {
+		"speaker": "rynka",
+		"lines": [
+			"There you are.",
+			"… I mean — welcome. Most people take longer to find the way down."
+		]
+	},
+	"hint_other_side": {
+		"speaker": "hint",
+		"lines": [
+			"Something glimmers beneath the surface."
+		]
+	},
+	"hint_cave_exit": {
+		"speaker": "hint",
+		"lines": [
+			"The way out stays dark. Something is still missing."
+		]
+	},
+	"hint_fog_shift": {
+		"speaker": "hint",
+		"lines": [
+			"Here, there is only one side. Follow her reflection."
+		]
+	},
+	"memory_fog": {
+		"speaker": "memory",
+		"lines": [
+			"(winding the music box) I'm doing my best to keep my promise. Every single day.",
+			"I talked to the moths today. They miss you too, Rynka… just like me."
+		]
+	},
+	"rynka_fog_reveal": {
+		"speaker": "rynka",
+		"lines": [
+			"I was waiting for you, Hender. I've always been here.",
+			"All these years, I watched over you. You kept your promise… and so did I."
+		]
+	},
+	"reveal_jetty": {
+		"speaker": "rynka",
+		"lines": [
+			"That night, I didn't come for the moths. I came for the light."
+		]
+	},
+	"reveal_house": {
+		"speaker": "rynka",
+		"lines": [
+			"I sang off-key on purpose, you know. Just to hear you complain."
+		]
+	},
+	"reveal_tree": {
+		"speaker": "rynka",
+		"lines": [
+			"I'm sorry I couldn't draw the fox that last year."
+		]
+	},
+	"reveal_fog": {
+		"speaker": "rynka",
+		"lines": [
+			"Every night you talked to me, I answered. You just couldn't hear me."
+		]
+	},
+	"rynka_last_way": {
+		"speaker": "rynka",
+		"lines": [
+			"Stay close. This part, we cross together."
+		]
+	},
+	"memory_last": {
+		"speaker": "memory",
+		"lines": [
+			"(winding the music box) Same spot as that first night. … I'm tired, love."
+		]
+	},
+	"rynka_last_after_scene": {
+		"speaker": "rynka",
+		"lines": [
+			"Your lantern went out that night. Right there, in the middle of the lake."
+		]
+	},
+	"rynka_last_lantern": {
+		"speaker": "rynka",
+		"lines": [
+			"This time, I'm the one holding the lantern."
+		]
+	},
+	"rynka_last_talk": {
+		"speaker": "rynka",
+		"lines": [
+			"You didn't even look up when I sat down, that first night.",
+			"I used to think forever was a long time.",
+			"It isn't. Not with you."
+		]
+	},
+	"rynka_last_question": {
+		"speaker": "rynka",
+		"lines": [
+			"Are you ready to come with me? To the other shore?"
+		],
+		"choices": [
+			{
+				"answer": "Yes. Let's go home.",
+				"reply": [
+					"Then take my hand. … Don't worry, I've got the light."
+				]
+			},
+			{
+				"answer": "Not yet.",
+				"reply": [
+					"Then I'll wait. I've always been good at that."
+				]
+			}
+		]
+	},
+	"bonus_lanterns": {
+		"speaker": "rynka",
+		"lines": [
+			"Someone sends these out every night. I wonder who they're for."
+		]
+	},
+	"bonus_stones": {
+		"speaker": "rynka",
+		"lines": [
+			"Old stones. Older than the lake, I think. They like the quiet."
+		]
+	},
+	"bonus_pier": {
+		"speaker": "rynka",
+		"lines": [
+			"Not every jetty gets a happy story."
+		]
+	},
+	"bonus_isle": {
+		"speaker": "rynka",
+		"lines": [
+			"Look at that tree. It grew crooked, and it grew anyway."
+		]
+	},
+	"bonus_marsh": {
+		"speaker": "rynka",
+		"lines": [
+			"Listen. The reeds are whispering. … No, I can't understand them either."
+		]
+	},
+	"teaser_alarm": {
+		"speaker": "rynka",
+		"lines": [
+			"Hender… Hender, your alarm's been ringing for ten minutes."
+		]
+	},
+	"credits": {
+		"speaker": "credits",
+		"lines": [
+			"Two Shores",
+			"A game by Ashenfor — story, art and music",
+			"Fox model: Quaternius (CC0)",
+			"Made with Godot for GitHub Game Off 2026",
+			"Thank you for playing"
+		]
+	},
+	"rynka_jetty_lantern": {
+		"speaker": "rynka",
+		"lines": [
+			"A lantern. It must have mattered to someone.",
+			"Take it back where it belongs."
+		]
+	},
+	"memory_jetty": {
+		"speaker": "memory",
+		"lines": [
+			"Mind if I sit? I come here most nights. The moths, you know. They always find the light.",
+			"I'm Rynka, by the way."
+		]
+	},
+	"rynka_jetty_after_scene": {
+		"speaker": "rynka",
+		"lines": [
+			"She just sat down next to you. Just like that.",
+			"Bold. … I think I like her."
+		]
+	},
+	"rynka_house_music_box": {
+		"speaker": "rynka",
+		"lines": [
+			"Oh! A music box… Now where did that come from?",
+			"We should bring it back to its owner."
+		]
+	},
+	"memory_house": {
+		"speaker": "memory",
+		"lines": [
+			"(laughs) If I go first, promise you'll never forget me. Keep this music box — wind it whenever you miss me."
+		]
+	},
+	"rynka_house_after_scene": {
+		"speaker": "rynka",
+		"lines": [
+			"She made you promise.",
+			"I hope you kept it… didn't you?"
+		]
+	},
+	"rynka_tree_knife": {
+		"speaker": "rynka",
+		"lines": [
+			"Oh — a knife. Worn smooth by the years.",
+			"Do you think it has something to do with that tree?"
+		]
+	},
+	"memory_tree": {
+		"speaker": "memory",
+		"lines": [
+			"Same tree, every year. Look how much it's grown.",
+			"… You were always the better one at drawing us."
+		]
+	},
+	"rynka_comment_1": {
+		"speaker": "rynka",
+		"lines": [
+			"The lake is quieter tonight. Or maybe you're just listening better."
+		]
+	},
+	"rynka_question_1": {
+		"speaker": "rynka",
+		"lines": [
+			"Do you like the night?"
+		],
+		"choices": [
+			{
+				"answer": "Yes, it's peaceful.",
+				"reply": [
+					"Me too. Everything is softer in the dark."
+				]
+			},
+			{
+				"answer": "Not really.",
+				"reply": [
+					"That's alright. The night likes you anyway."
+				]
+			},
+			{
+				"answer": "I don't remember.",
+				"reply": [
+					"… That's alright too. You will."
+				]
+			}
+		]
+	},
+	"rynka_comment_2": {
+		"speaker": "rynka",
+		"lines": [
+			"You don't have to hurry. Nothing here is going anywhere."
+		]
+	},
+	"rynka_comment_3": {
+		"speaker": "rynka",
+		"lines": [
+			"I like the fireflies. They never ask where you're going."
+		]
+	},
+	"rynka_question_2": {
+		"speaker": "rynka",
+		"lines": [
+			"If you could keep only one memory, which would it be?"
+		],
+		"choices": [
+			{
+				"answer": "The first one.",
+				"reply": [
+					"Beginnings are precious."
+				]
+			},
+			{
+				"answer": "The happiest one.",
+				"reply": [
+					"Good answer. … The best answer, maybe."
+				]
+			}
+		]
+	},
+	"rynka_comment_4": {
+		"speaker": "rynka",
+		"lines": [
+			"Sometimes I think the moon is just the lake's reflection, looking back."
+		]
+	},
+	"rynka_tree_after_scene": {
+		"speaker": "rynka",
+		"lines": [
+			"She always drew the fox. Every single year. Until—",
+			"… You kept carving anyway, didn't you?",
+			"Never mind. Let's keep going."
+		]
+	},
+	"rynka_comment_5": {
+		"speaker": "rynka",
+		"lines": [
+			"Look, the fireflies are following us."
+		]
+	},
+	"rynka_comment_6": {
+		"speaker": "rynka",
+		"lines": [
+			"The moon is so big tonight."
+		]
+	},
+	"rynka_comment_7": {
+		"speaker": "rynka",
+		"lines": [
+			"You can slow down, you know. We're not in a hurry."
+		]
+	},
+	"rynka_comment_8": {
+		"speaker": "rynka",
+		"lines": [
+			"I love the sound of the water against the boat."
+		]
+	},
+	"rynka_comment_9": {
+		"speaker": "rynka",
+		"lines": [
+			"You always look at the sky when you're thinking."
+		]
+	},
+	"rynka_comment_10": {
+		"speaker": "rynka",
+		"lines": [
+			"It's cold tonight… good thing I'm a flame."
+		]
+	},
+	"rynka_comment_11": {
+		"speaker": "rynka",
+		"lines": [
+			"Strange… I feel like I've known you for a long time."
+		]
+	},
+	"rynka_comment_12": {
+		"speaker": "rynka",
+		"lines": [
+			"Take your time. I'm good at waiting."
+		]
+	},
+	"rynka_question_3": {
+		"speaker": "rynka",
+		"lines": [
+			"Do you think two people can stay together… even after?"
+		],
+		"choices": [
+			{
+				"answer": "I hope so.",
+				"reply": [
+					"So do I. … More than you know."
+				]
+			},
+			{
+				"answer": "I don't know.",
+				"reply": [
+					"That's alright. Some things you only learn at the very end."
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,2 @@
+fox.glb — "Fox" by Quaternius (quaternius.com), CC0 1.0 (public domain).
+Used for Rynka's fox spirit (scripts/world/fox_spirit.gd), drawn with shaders/fox_spirit.gdshader.

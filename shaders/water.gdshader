@@ -1,6 +1,7 @@
 shader_type spatial;
 render_mode unshaded, cull_back, depth_draw_opaque;
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/hull_mask.gdshaderinc"
 
 // Reflection texture rendered by the mirror camera (see planar_reflection.gd)
 uniform sampler2D reflection_tex : filter_linear, repeat_disable;
@@ -41,6 +42,9 @@ float height(vec2 p) {
 }
 
 void fragment() {
+	if (in_hull(world_pos)) {
+		discard;  // inside the boat: no water
+	}
 	vec2 p = world_pos.xz;
 	float e = 0.06;
 	float hx = height(p + vec2(e, 0.0)) - height(p - vec2(e, 0.0));

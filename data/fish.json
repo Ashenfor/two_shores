@@ -1,0 +1,35 @@
+{
+	"_comment": "The fish of the hidden fishing game (scripts/fishing.gd). name: shown when caught. Rynka's line for each is 'fish_<id>' in dialogue.json (first catch only). Rules: 'wary' bites once for nothing first (a Shift then scares it away); 'cast_from' only bites if the line was cast from that side ('surface' or 'reflection'); 'where' is 'cave' or a node of main.tscn, with 'near' its reach in metres; 'weight' how often it comes (higher: more often).",
+	"species": [
+		{
+			"id": "glimmer",
+			"name": "Glimmerfin",
+			"weight": 6
+		},
+		{
+			"id": "wary",
+			"name": "Shy Moonperch",
+			"wary": true,
+			"weight": 3
+		},
+		{
+			"id": "surfacer",
+			"name": "Mirror Carp",
+			"cast_from": "reflection",
+			"weight": 3
+		},
+		{
+			"id": "reeds",
+			"name": "Reed Whisperer",
+			"where": "Lake/Bonus/ReedMarsh",
+			"near": 30,
+			"weight": 8
+		},
+		{
+			"id": "cave",
+			"name": "Hollow Lantern",
+			"where": "cave",
+			"weight": 8
+		}
+	]
+}

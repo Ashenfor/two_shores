@@ -25,6 +25,10 @@ enum State { WAITING, CARRIED, DONE }
 @export_group("Story")
 @export var reveals_colors := false  ## after its scene, a travelling shot visits every memory and gives them their colours
 @export var final := false           ## after its scene, the lantern goes out and Rynka asks the last question
+@export_group("Showing the way")
+@export var announce := false  ## when this memory opens, the camera first shows its place, with the line unlock_<id> (off: her fox's leaps show the way)
+@export var showcase: Node3D  ## what the camera shows then (default: its DropPoint)
+@export_range(0.0, 80.0, 0.5, "suffix:m") var exit_radius := 0.0  ## after its scene, Rynka first leads the boat this far out (by the ReturnRoute, backwards) before showing the next place (0: right away)
 
 const CUE_COLOR := Color("#bff6ff")
 const HINT_COLOR := Color("#ffc8ec")
@@ -32,6 +36,7 @@ const NEAR_DISTANCE := 26.0  # m: without a fragment, Rynka's dialogue_found pla
 const CARRY_OFFSET := Vector3(0, 1.8, 0)  # where a carried fragment floats, above the boat
 const CARRY_SCALE := 0.55
 const SPECTRAL_COLOR := Color("#d6dde8")  # silver: the memories have no colour until the reveal
+const TRUE_COLORS := {"hender": Color("#36f0d2"), "rynka": Color("#ff70c8")}  # their colours at the reveal (as on the boat)
 
 var _true_colors := {}  # SpiritFlame -> its colour, given back by reveal_colors()
 
@@ -69,7 +74,10 @@ func _ready() -> void:
 	scene.visible = false
 	# the spirits in the scene are silver; their colours (set in the editor) come back at the reveal
 	for f in scene.find_children("*", "SpiritFlame"):
-		_true_colors[f] = f.color
+		var c: Color = f.color
+		if c.s < 0.2:  # left silver in the editor: each spirit's own colour, by its name
+			c = TRUE_COLORS.get(String(f.name).to_lower(), c)
+		_true_colors[f] = c
 		f.color = SPECTRAL_COLOR
 		f.spark_color = SPECTRAL_COLOR.lightened(0.4)
 	# a soft pulsing ring on the water: "bring it back here" (surface, while carrying)
@@ -171,11 +179,31 @@ func guide_route(boat: Vector3) -> PackedVector3Array:
 	return pts
 
 
+## The way out after the scene (exit_radius): the ReturnRoute, backwards
+func exit_route() -> PackedVector3Array:
+	var pts := PackedVector3Array()
+	var route := get_node_or_null("ReturnRoute") as Path3D
+	if route and route.curve:
+		for i in range(route.curve.point_count - 1, -1, -1):
+			pts.append(route.to_global(route.curve.get_point_position(i)))
+	return pts
+
+
+## Inside exit_radius of the place (the boat has not left yet)
+func holds(boat: Vector3) -> bool:
+	return _flat_distance(boat, global_position) < exit_radius
+
+
+## Where the camera looks when this memory opens
+func showcase_point() -> Vector3:
+	return (showcase if showcase else drop_point).global_position
+
+
 ## The reveal (memory 5): the spirits get their true colours back
 func reveal_colors() -> void:
 	for f: SpiritFlame in _true_colors:
 		f.color = _true_colors[f]
-		f.spark_color = Color(0, 0, 0, 0)
+		f.spark_color = Color(0.56, 0.98, 1.0) if String(f.name).to_lower() == "rynka" else Color(0, 0, 0, 0)  # her sparks, as on the boat
 
 
 func _flat_distance(a: Vector3, b: Vector3) -> float:

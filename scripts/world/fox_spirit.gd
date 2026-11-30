@@ -20,6 +20,21 @@ const TAIL_DRAG := 0.25
 const TAIL_GRAVITY := 0.4     # the tail droops a little when it lags behind
 const EAR_STIFFNESS := 2.5    # ears are firmer: they only flick
 const EAR_DRAG := 0.45
+## m/s her paws travel over the ground at speed 1, for a 1 m long fox (measured on the model's
+## feet): the animations are sped up or slowed down to match how fast she really goes
+const GALLOP_PACE := 1.6
+const WALK_PACE := 0.42
+const TURN_RATE := 5.0        # how quickly she turns toward where she goes (higher: sharper)
+const LEAN := 0.12            # how much she leans into a turn
+const RESTS := ["Idle", "Idle_2", "Idle_2_HeadLow"]  # while she waits, she changes now and then
+const REST_CHANGE := Vector2(4.0, 8.0)  # s between two changes (random in this range)
+const SPLASH_COUNT := 26      # droplets of light when she goes in or out of the water
+## Moments of the model's "Gallop_Jump" (s), measured on its paws: a leap is driven phase by
+## phase so the legs match the arc (crouch and push on the water, stretch out in the air)
+const JUMP := "Gallop_Jump"
+const JUMP_CROUCH := 0.2      # she starts to crouch
+const JUMP_TAKEOFF := 0.53    # the hind paws leave the water
+const JUMP_LANDING := 0.9     # the front paws touch it again
 
 var opacity := 1.0:
 	set(v):
@@ -31,6 +46,8 @@ var opacity := 1.0:
 var _anim: AnimationPlayer
 var _mat: ShaderMaterial
 var _current := ""
+var _rest_left := 0.0
+var _jump_phase := ""
 
 
 func _ready() -> void:
@@ -80,6 +97,7 @@ func _add_springs(skeleton: Skeleton3D) -> void:
 func play(anim: String, speed := 1.0) -> void:
 	if not _anim or not _anim.has_animation(anim):
 		return
+	_jump_phase = ""
 	_anim.speed_scale = speed
 	if anim != _current or not _anim.is_playing():
 		_current = anim
@@ -109,11 +127,116 @@ func play_loop_over(anim: String, duration: float) -> void:
 		_anim.seek(0.0, true)
 
 
-## Faces a point on the water (turns around its up axis only)
+## A leap, phase by phase: "crouch" (before the first one), "air" (takeoff to landing),
+## "ground" (paws on the water, to the next takeoff), each lasting `duration` seconds.
+## Call it every frame; it acts when the phase changes. "" forgets the last phase.
+func jump_phase(phase: String, duration: float) -> void:
+	if phase == _jump_phase or not _anim or not _anim.has_animation(JUMP):
+		return
+	_jump_phase = phase
+	if phase == "":
+		return
+	var a := _anim.get_animation(JUMP)
+	a.loop_mode = Animation.LOOP_LINEAR  # "ground" goes on through the end into the next round
+	var span := 0.0
+	match phase:
+		"crouch":
+			span = JUMP_TAKEOFF - JUMP_CROUCH
+			_start_at(JUMP_CROUCH)
+		"air":
+			span = JUMP_LANDING - JUMP_TAKEOFF
+			if _current != JUMP:
+				_start_at(JUMP_TAKEOFF)
+		"ground":
+			span = a.length - JUMP_LANDING + JUMP_TAKEOFF
+	_anim.speed_scale = span / maxf(duration, 0.05)
+
+
+func _start_at(time: float) -> void:
+	_current = JUMP
+	_anim.play(JUMP, 0.15)
+	_anim.seek(time, true)
+
+
+## Runs (or walks) at `speed` m/s: the gait is chosen and its pace matched to the ground,
+## so her paws do not slide on the water
+func move_at(speed: float, walk_below := 2.2) -> void:
+	if speed > walk_below:
+		play("Gallop", speed / (GALLOP_PACE * body_length))
+	else:
+		play("Walk", maxf(speed, 0.2) / (WALK_PACE * body_length))
+
+
+## Waiting: she stands, looks around, lowers her head... changing now and then
+func rest(dt: float) -> void:
+	_rest_left -= dt
+	if _rest_left <= 0.0 or not _current in RESTS:
+		_rest_left = randf_range(REST_CHANGE.x, REST_CHANGE.y)
+		var pick: String = RESTS[randi() % RESTS.size()] if _current in RESTS else "Idle"
+		if _anim and _anim.has_animation(pick):
+			_current = pick
+			_jump_phase = ""
+			_anim.speed_scale = 1.0
+			_anim.play(pick, 0.6)  # a slow blend: no jolt
+
+
+## Faces a point on the water at once (turns around its up axis only)
 func face(p: Vector3) -> void:
 	var d := Vector3(p.x - global_position.x, 0, p.z - global_position.z)
 	if d.length() > 0.01:
 		rotation.y = atan2(d.x, d.z)  # the model looks along +Z
+		rotation.z = 0.0
+
+
+## Turns toward a point smoothly, leaning into the turn like a running animal
+func turn_toward(p: Vector3, dt: float, rate := TURN_RATE) -> void:
+	var d := Vector3(p.x - global_position.x, 0, p.z - global_position.z)
+	if d.length() < 0.01:
+		return
+	var want := atan2(d.x, d.z)
+	var diff := wrapf(want - rotation.y, -PI, PI)
+	var step := diff * minf(1.0, dt * rate)
+	rotation.y += step
+	var lean_to := clampf(-step / maxf(dt, 0.001) * LEAN, -0.35, 0.35)
+	rotation.z = lerpf(rotation.z, lean_to, minf(1.0, dt * 4.0))
+
+
+## Droplets of light bursting from the water where she goes in or comes out
+func splash(at: Vector3, strength := 1.0) -> void:
+	var p := GPUParticles3D.new()
+	p.one_shot = true
+	p.explosiveness = 0.9
+	p.amount = int(SPLASH_COUNT * strength)
+	p.lifetime = 0.9
+	p.visibility_aabb = AABB(Vector3(-3, -1, -3), Vector3(6, 5, 6))
+	var pm := ParticleProcessMaterial.new()
+	pm.emission_shape = ParticleProcessMaterial.EMISSION_SHAPE_RING
+	pm.emission_ring_axis = Vector3.UP
+	pm.emission_ring_radius = 0.35
+	pm.emission_ring_inner_radius = 0.1
+	pm.emission_ring_height = 0.02
+	pm.direction = Vector3.UP
+	pm.spread = 35.0
+	pm.initial_velocity_min = 1.2 * strength
+	pm.initial_velocity_max = 2.6 * strength
+	pm.gravity = Vector3(0, -6.0, 0)
+	pm.scale_min = 0.6
+	pm.scale_max = 1.3
+	var grad := Gradient.new()
+	grad.set_color(0, Color(1, 1, 1, 1))
+	grad.set_color(1, Color(1, 1, 1, 0))
+	var gt := GradientTexture1D.new()
+	gt.gradient = grad
+	pm.color_ramp = gt
+	p.process_material = pm
+	var q := QuadMesh.new()
+	q.size = Vector2.ONE * 0.09
+	q.material = MeshUtils.glow_material(color.lerp(Color.WHITE, 0.4), 1.0)
+	p.draw_pass_1 = q
+	get_parent().add_child(p)
+	p.global_position = Vector3(at.x, 0.05, at.z)
+	p.emitting = true
+	p.finished.connect(p.queue_free)
 
 
 ## Tilts the nose up (> 0) or down (< 0), to follow a jump's arc

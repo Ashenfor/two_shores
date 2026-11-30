@@ -7,6 +7,158 @@
 			"… I mean — welcome. Most people take longer to find the way down."
 		]
 	},
+	"rynka_calling": {
+		"speaker": "rynka",
+		"lines": [
+			"Hender…",
+			"Come down to me."
+		]
+	},
+	"hint_first_shift": {
+		"speaker": "hint",
+		"lines": [
+			"The voice comes from beneath the water. Press Shift."
+		]
+	},
+	"rynka_intro_guide": {
+		"speaker": "rynka",
+		"lines": [
+			"Shh. It's nothing to be afraid of.",
+			"It's… more complicated than that. But I'm here to guide you."
+		]
+	},
+	"rynka_intro_lake": {
+		"speaker": "rynka",
+		"lines": [
+			"This is a place where grieving hearts find what they lost.",
+			"Look, there. That old jetty. Let's start there."
+		]
+	},
+	"unlock_house": {
+		"speaker": "rynka",
+		"lines": [
+			"Look, the lake is opening up. The next memory is in that cave."
+		]
+	},
+	"unlock_tree": {
+		"speaker": "rynka",
+		"lines": [
+			"That tree wasn't there before. … It looks like it's been waiting for you."
+		]
+	},
+	"unlock_fog": {
+		"speaker": "rynka",
+		"lines": [
+			"The fog… Stay close in there. Don't lose sight of me."
+		]
+	},
+	"unlock_last": {
+		"speaker": "rynka",
+		"lines": [
+			"Our jetty. … Come, Hender. It's time."
+		]
+	},
+	"hender_hears_her": {
+		"speaker": "hender",
+		"lines": [
+			"That voice… Who's there?"
+		]
+	},
+	"hender_intro": {
+		"speaker": "hender",
+		"lines": [
+			"What just happened? … Am I dead?",
+			"I think I'd be alright with that."
+		]
+	},
+	"hender_after_jetty": {
+		"speaker": "hender",
+		"lines": [
+			"It was never five minutes. It was always an hour.",
+			"… I'd give anything for one more."
+		]
+	},
+	"hender_after_house": {
+		"speaker": "hender",
+		"lines": [
+			"Every night. I never missed one.",
+			"It was the only thing in the house that still sounded like her."
+		]
+	},
+	"hender_after_tree": {
+		"speaker": "hender",
+		"lines": [
+			"She always said my wolves looked like potatoes.",
+			"… I'd give anything to hear her say it again."
+		]
+	},
+	"wonder_bloom": {
+		"speaker": "rynka",
+		"lines": [
+			"Oh! The flowers open when we cross. Like they were waiting for us."
+		]
+	},
+	"wonder_all_blooms": {
+		"speaker": "rynka",
+		"lines": [
+			"Every flower on the lake is open. … It's beautiful, isn't it?"
+		]
+	},
+	"wonder_fish": {
+		"speaker": "rynka",
+		"lines": [
+			"Did you see that? Fish made of light!"
+		]
+	},
+	"rod_found": {
+		"speaker": "rynka",
+		"lines": [
+			"A fishing rod. Someone spent a lot of quiet nights here."
+		]
+	},
+	"hender_rod_found": {
+		"speaker": "hender",
+		"lines": [
+			"I used to fish off that jetty. Never caught a thing.",
+			"… I didn't mind. The company was better."
+		]
+	},
+	"fish_glimmer": {
+		"speaker": "rynka",
+		"lines": [
+			"Your first one! Look how it shines."
+		]
+	},
+	"fish_wary": {
+		"speaker": "rynka",
+		"lines": [
+			"That one was shy. You were patient."
+		]
+	},
+	"fish_surfacer": {
+		"speaker": "rynka",
+		"lines": [
+			"Only from the reflection, that one. Clever."
+		]
+	},
+	"fish_reeds": {
+		"speaker": "rynka",
+		"lines": [
+			"Hiding in the reeds… not anymore."
+		]
+	},
+	"fish_cave": {
+		"speaker": "rynka",
+		"lines": [
+			"Even in the dark, something shines."
+		]
+	},
+	"fish_all": {
+		"speaker": "rynka",
+		"lines": [
+			"Every fish on the lake. … Look at you. You never caught a thing, back then."
+		]
+	},
 	"hint_other_side": {
 		"speaker": "hint",
 		"lines": [
@@ -27,40 +179,44 @@
 	},
 	"memory_fog": {
 		"speaker": "memory",
+		"voices": [
+			"hender",
+			"hender"
+		],
 		"lines": [
-			"(winding the music box) I'm doing my best to keep my promise. Every single day.",
-			"I talked to the moths today. They miss you too, Rynka… just like me."
+			"Another day without you. I wound the box again.",
+			"The house is so quiet. … Goodnight, love."
 		]
 	},
 	"rynka_fog_reveal": {
 		"speaker": "rynka",
 		"lines": [
-			"I was waiting for you, Hender. I've always been here.",
-			"All these years, I watched over you. You kept your promise… and so did I."
+			"I heard every one of those goodnights, Hender.",
+			"I've been here the whole time. I was waiting for you."
 		]
 	},
 	"reveal_jetty": {
 		"speaker": "rynka",
 		"lines": [
-			"That night, I didn't come for the moths. I came for the light."
+			"Five more minutes… I'd say it a thousand times again."
 		]
 	},
 	"reveal_house": {
 		"speaker": "rynka",
 		"lines": [
-			"I sang off-key on purpose, you know. Just to hear you complain."
+			"You kept your promise. Every single night."
 		]
 	},
 	"reveal_tree": {
 		"speaker": "rynka",
 		"lines": [
-			"I'm sorry I couldn't draw the fox that last year."
+			"Your wolves really did look like potatoes. I loved every one of them."
 		]
 	},
 	"reveal_fog": {
 		"speaker": "rynka",
 		"lines": [
-			"Every night you talked to me, I answered. You just couldn't hear me."
+			"Every night you said goodnight. Every night, I answered."
 		]
 	},
 	"rynka_last_way": {
@@ -71,28 +227,34 @@
 	},
 	"memory_last": {
 		"speaker": "memory",
+		"voices": [
+			"hender",
+			"hender"
+		],
 		"lines": [
-			"(winding the music box) Same spot as that first night. … I'm tired, love."
+			"(winding the music box) One more night on our jetty.",
+			"… I'm tired, love."
 		]
 	},
 	"rynka_last_after_scene": {
 		"speaker": "rynka",
 		"lines": [
-			"Your lantern went out that night. Right there, in the middle of the lake."
+			"That was your last night on the lake.",
+			"You weren't alone. Not for a second."
 		]
 	},
 	"rynka_last_lantern": {
 		"speaker": "rynka",
 		"lines": [
-			"This time, I'm the one holding the lantern."
+			"This time, you don't have to wait for me."
 		]
 	},
 	"rynka_last_talk": {
 		"speaker": "rynka",
 		"lines": [
-			"You didn't even look up when I sat down, that first night.",
-			"I used to think forever was a long time.",
-			"It isn't. Not with you."
+			"Do you remember all those nights on this jetty?",
+			"Five more minutes, every time.",
+			"… We have all the time we want now."
 		]
 	},
 	"rynka_last_question": {
@@ -104,7 +266,7 @@
 			{
 				"answer": "Yes. Let's go home.",
 				"reply": [
-					"Then take my hand. … Don't worry, I've got the light."
+					"Then take my hand. We'll go together."
 				]
 			},
 			{
@@ -164,56 +326,71 @@
 	"rynka_jetty_lantern": {
 		"speaker": "rynka",
 		"lines": [
-			"A lantern. It must have mattered to someone.",
-			"Take it back where it belongs."
+			"An old lantern. Someone sat by this one for a lot of nights.",
+			"Let's take it back to the jetty."
 		]
 	},
 	"memory_jetty": {
 		"speaker": "memory",
+		"voices": [
+			"rynka",
+			"hender",
+			"rynka"
+		],
 		"lines": [
-			"Mind if I sit? I come here most nights. The moths, you know. They always find the light.",
-			"I'm Rynka, by the way."
+			"Look at the moths. They come back every night… just like us.",
+			"Five more minutes?",
+			"(laughs) You always say that."
 		]
 	},
 	"rynka_jetty_after_scene": {
 		"speaker": "rynka",
 		"lines": [
-			"She just sat down next to you. Just like that.",
-			"Bold. … I think I like her."
+			"Five more minutes, every night?",
+			"That sounds like a nice way to spend a life."
 		]
 	},
 	"rynka_house_music_box": {
 		"speaker": "rynka",
 		"lines": [
-			"Oh! A music box… Now where did that come from?",
-			"We should bring it back to its owner."
+			"Oh, a music box. Still in one piece.",
+			"It must belong to someone. Let's take it home."
 		]
 	},
 	"memory_house": {
 		"speaker": "memory",
+		"voices": [
+			"rynka",
+			"rynka"
+		],
 		"lines": [
-			"(laughs) If I go first, promise you'll never forget me. Keep this music box — wind it whenever you miss me."
+			"(laughing) If I go first, don't you dare forget me.",
+			"Wind this up when you miss me, okay?"
 		]
 	},
 	"rynka_house_after_scene": {
 		"speaker": "rynka",
 		"lines": [
 			"She made you promise.",
-			"I hope you kept it… didn't you?"
+			"… Did you keep it?"
 		]
 	},
 	"rynka_tree_knife": {
 		"speaker": "rynka",
 		"lines": [
-			"Oh — a knife. Worn smooth by the years.",
+			"A carving knife. The handle's worn smooth.",
 			"Do you think it has something to do with that tree?"
 		]
 	},
 	"memory_tree": {
 		"speaker": "memory",
+		"voices": [
+			"hender",
+			"hender"
+		],
 		"lines": [
-			"Same tree, every year. Look how much it's grown.",
-			"… You were always the better one at drawing us."
+			"Another year. … It's just me this time.",
+			"I tried to draw your fox. It doesn't look right without you."
 		]
 	},
 	"rynka_comment_1": {
@@ -289,9 +466,8 @@
 	"rynka_tree_after_scene": {
 		"speaker": "rynka",
 		"lines": [
-			"She always drew the fox. Every single year. Until—",
-			"… You kept carving anyway, didn't you?",
-			"Never mind. Let's keep going."
+			"One mark for every year…",
+			"… Let's keep going."
 		]
 	},
 	"rynka_comment_5": {

@@ -4,6 +4,8 @@
 [ext_resource type="Script" path="res://scripts/boat_model.gd" id="2_fsggc"]
 [ext_resource type="Script" path="res://scripts/world/spirit_flame.gd" id="3_bt8vh"]
 [ext_resource type="Script" path="res://scripts/world/boat_aura.gd" id="4_wo52m"]
+[ext_resource type="Script" path="res://scripts/rowboat_model.gd" id="5_rowbt"]
+[ext_resource type="PackedScene" uid="uid://dumxwflb8wmwv" path="res://assets/models/stylized_low_poly_rowboat_with_paddles.glb" id="6_rowgl"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m2jbu"]
 shading_mode = 0
@@ -40,14 +42,22 @@ size = Vector2(0.9, 0.9)
 script = ExtResource("1_evv4r")
 
 [node name="Model" type="Node3D" parent="." unique_id=808615465]
+script = ExtResource("5_rowbt")
+paddles = 1
+
+[node name="Rowboat" parent="Model" instance=ExtResource("6_rowgl")]
+transform = Transform3D(0, 0, 0.33, 0, 0.33, 0, -0.33, 0, 0, 0, -0.22, 0)
+
+[node name="Crook" type="Node3D" parent="."]
 script = ExtResource("2_fsggc")
+hull = false
 
 [node name="PlayerFlame" type="Node3D" parent="." unique_id=279589880]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0.45)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0.94)
 script = ExtResource("3_bt8vh")
 
 [node name="RynkaFlame" type="Node3D" parent="." unique_id=463486743]
-transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -0.12, 0.25, -0.6)
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0.14, 0.14)
 script = ExtResource("3_bt8vh")
 color = Color(1, 0.4392157, 0.78431374, 1)
 spark_color = Color(0.56078434, 0.9764706, 1, 1)

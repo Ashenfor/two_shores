@@ -26,7 +26,7 @@ const EAGER_LOST := 3.0    # in the dark: s without progress before she shows th
 const EAGER_AGAIN := 4.0
 const EAGER_HOP := 10.0
 const EAGER_PATH_LIFE := 45.0
-const WALK_SPEED := 1.5    # m/s: the last steps before she sits
+const WALK_SPEED := 1.0    # m/s: the last steps before she sits
 const WALK_DISTANCE := 2.5 # m walked (not run) before each spot
 const VANISH_AFTER := 5.0  # m she runs in sight before fading away (on long stretches)
 const GHOST_SPEED := 9.0   # m/s while she is not seen
@@ -38,8 +38,11 @@ const DOTS := 120          # lights available (reused)
 const WAKE_STEP := 2.4     # m between two wake ripples
 const SURFACE_OPACITY := 0.45  # on the surface she is only half there
 const FADE_SPEED := 2.5    # opacity per second
-const DIVE_TIME := 1.2
-const EMERGE_TIME := 0.6
+const DIVE_TIME := 1.3
+const DIVE_LENGTH := 2.6   # m she covers in her dive
+const DIVE_HEIGHT := 0.8   # m at the top of it
+const DIVE_ENTRY := 0.6    # part of the dive when her nose reaches the water
+const EMERGE_TIME := 0.7
 const NO_REFLECTION_LAYER := 3
 
 enum Mode { HIDDEN, GOING, GHOST, SITTING, LEAVING, DIVING, WAITING, EMERGING }
@@ -106,8 +109,9 @@ func update(dt: float, boat: Vector3, route: PackedVector3Array, goal_id: String
 			_fade(dt, 0.0)
 		Mode.SITTING:
 			_fade(dt, full)
-			_fox.face(boat)
+			_fox.turn_toward(boat, dt, 2.0)  # she turns, unhurried, to watch the boat come
 			_fox.set_pitch(0.0)
+			_fox.rest(dt)
 			var fox := _fox.position
 			var d := Vector2(boat.x - fox.x, boat.z - fox.z).length()
 			if d < COME_CLOSE and _stop < _path_length - 0.5:
@@ -118,31 +122,35 @@ func update(dt: float, boat: Vector3, route: PackedVector3Array, goal_id: String
 			_fade(dt, 0.0)
 			if _alpha <= 0.0:
 				_mode = Mode.HIDDEN
-		Mode.DIVING:  # a small leap forward, nose down into the water, a splash, gone
+		Mode.DIVING:  # a leap forward in an arc, nose first into the water, a splash, gone
 			_dive_t += dt
 			var u := minf(_dive_t / DIVE_TIME, 1.0)
-			var p := _here(_s + u * 1.4)
-			_fox.position = Vector3(p.x, 3.2 * u * (0.5 - u), p.z)  # up, then under the water
-			_fox.set_pitch(atan(3.2 * (0.5 - 2.0 * u)) * 0.7)
-			if u > 0.5 and not _splashed:
+			var p := _here(_s + u * DIVE_LENGTH)
+			var a := DIVE_HEIGHT * 4.0 / (DIVE_ENTRY * DIVE_ENTRY)  # the arc meets the water at DIVE_ENTRY
+			_fox.position = Vector3(p.x, a * u * (DIVE_ENTRY - u), p.z)  # up, then on under the water
+			_fox.set_pitch(atan(a * (DIVE_ENTRY - 2.0 * u) / DIVE_LENGTH) * lerpf(0.5, 1.0, minf(u / DIVE_ENTRY, 1.0)))  # the nose follows the arc, more and more
+			if u > DIVE_ENTRY and not _splashed:
 				_splashed = true
 				ripple.emit(p.x, p.z, 1.4)
-			_alpha = full * (1.0 - smoothstep(0.55, 0.9, u))
+				_fox.splash(p)
+			_alpha = full * (1.0 - smoothstep(DIVE_ENTRY + 0.05, 0.95, u))
 			_fox.opacity = _alpha
 			if u >= 1.0:
+				_s += DIVE_LENGTH * DIVE_ENTRY  # where she went in: she comes out there
 				_mode = Mode.WAITING
 		Mode.WAITING:  # she waits under the obstacle until the player crosses to the other side
 			if in_reflection != _waiting_side:
 				_mode = Mode.EMERGING
 				_dive_t = 0.0
-				_fox.play("Gallop", 0.8)
-		Mode.EMERGING:  # she comes back up out of the water, then goes on
+				_fox.move_at(run_speed)
+				_fox.splash(_here(_s), 0.7)
+		Mode.EMERGING:  # she springs back up out of the water, then goes on
 			_dive_t += dt
 			var e := minf(_dive_t / EMERGE_TIME, 1.0)
-			var p2 := _here(_s + 1.4)
-			_fox.position = Vector3(p2.x, -0.9 * (1.0 - e) * (1.0 - e), p2.z)
-			_fox.set_pitch(0.5 * (1.0 - e))
-			_alpha = full * e
+			var p2 := _here(_s + 1.4 * e)
+			_fox.position = Vector3(p2.x, -0.9 * (1.0 - e) * (1.0 - e) + 0.35 * sin(e * PI), p2.z)
+			_fox.set_pitch(0.6 * (1.0 - e))
+			_alpha = full * smoothstep(0.0, 0.5, e)
 			_fox.opacity = _alpha
 			if e >= 1.0:
 				_s += 1.4
@@ -217,7 +225,8 @@ func _go(dt: float, boat: Vector3, in_reflection: bool) -> void:
 				_splashed = false
 				_waiting_side = in_reflection
 				_alpha = maxf(_alpha, 0.6)
-				_fox.play_over("Gallop_Jump", DIVE_TIME)
+				_fox.jump_phase("", 0.0)
+				_fox.jump_phase("air", DIVE_TIME * DIVE_ENTRY)  # her legs stretch out over the arc
 				return
 	var left := _stop - _s
 	var speed := run_speed
@@ -235,18 +244,17 @@ func _go(dt: float, boat: Vector3, in_reflection: bool) -> void:
 	var side := Vector3(-dir.z, 0, dir.x)
 	_fox.position = here + side * WANDER * sin(_s * 0.55)  # a loose, living line
 	_fox.set_pitch(0.0)
-	_fox.face(ahead + side * WANDER * sin((_s + 1.6) * 0.55))
-	_fox.play("Gallop" if speed > 2.6 else "Walk", speed / run_speed * 1.1 if speed > 2.6 else speed / WALK_SPEED)
+	_fox.turn_toward(ahead + side * WANDER * sin((_s + 1.6) * 0.55), dt)
+	_fox.move_at(speed)
 	if _s - _last_dot >= DOT_STEP:
 		_last_dot = _s
 		_drop_dot(here)
 	if _mode == Mode.GOING and _s - _last_wake >= WAKE_STEP:
 		_last_wake = _s
 		ripple.emit(here.x, here.z, 0.5)
-	if _s >= _stop:  # ...and sits, waiting for the boat
+	if _s >= _stop:  # ...and stops, waiting for the boat
 		_mode = Mode.SITTING
-		_fox.play("Idle")
-		_fox.face(boat)
+		_fox.rest(0.0)
 
 
 func _here(s: float) -> Vector3:

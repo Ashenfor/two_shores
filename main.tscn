@@ -1,72 +1,75 @@
-[gd_scene format=4 uid="uid://dvaysy6jug30g"]
+[gd_scene format=4]
 
-[ext_resource type="Script" uid="uid://dteogsj058pb4" path="res://scripts/main.gd" id="1_4w656"]
-[ext_resource type="Texture2D" uid="uid://bo564cy7r4812" path="res://assets/textures/treeline_0.png" id="2_e71vb"]
-[ext_resource type="Texture2D" uid="uid://weef51vwrewq" path="res://assets/textures/treeline_1.png" id="3_rnkwl"]
-[ext_resource type="Texture2D" uid="uid://ba5xld2ih34av" path="res://assets/textures/treeline_2.png" id="4_vke2r"]
-[ext_resource type="Texture2D" uid="uid://c075jlkwiay1r" path="res://assets/textures/treeline_3.png" id="5_uit24"]
-[ext_resource type="Texture2D" uid="uid://cymr4x4muan46" path="res://assets/textures/treeline_4.png" id="6_ruth0"]
-[ext_resource type="Texture2D" uid="uid://ib788k1t87pq" path="res://assets/textures/treeline_5.png" id="7_rm4vd"]
-[ext_resource type="Texture2D" uid="uid://baihluxwxd2oh" path="res://assets/textures/mountains.png" id="8_pjyto"]
-[ext_resource type="Shader" uid="uid://cqse4bx787amj" path="res://shaders/sky.gdshader" id="9_sm6fg"]
-[ext_resource type="Script" uid="uid://clryqc04jryx1" path="res://scripts/planar_reflection.gd" id="10_b17eg"]
-[ext_resource type="Shader" uid="uid://d4cdudapje47e" path="res://shaders/water.gdshader" id="11_ntx8l"]
-[ext_resource type="Shader" uid="uid://dcdthup6bk560" path="res://shaders/mist.gdshader" id="12_uatky"]
-[ext_resource type="Shader" uid="uid://dovtq1de1p71n" path="res://shaders/firefly.gdshader" id="13_rqtf5"]
-[ext_resource type="Script" uid="uid://cmid0cb5dt45g" path="res://scripts/world/reed_clump.gd" id="15_wu3dr"]
-[ext_resource type="Script" uid="uid://bavjevv8wuunr" path="res://scripts/world/lake_prop.gd" id="16_cyx1q"]
-[ext_resource type="PackedScene" uid="uid://c0anee2j3emjr" path="res://assets/nature/Rock_Medium_1.gltf" id="17_0dhbp"]
-[ext_resource type="PackedScene" uid="uid://bwhjc8f2u1ijt" path="res://assets/nature/Rock_Medium_2.gltf" id="18_jx0wj"]
-[ext_resource type="PackedScene" uid="uid://csipjlgn3tcay" path="res://assets/nature/Rock_Medium_3.gltf" id="19_kkkcx"]
-[ext_resource type="Script" uid="uid://ijvcdx3hlbon" path="res://scripts/world/lily_patch.gd" id="20_34ol3"]
-[ext_resource type="Script" uid="uid://0xs11jgabbed" path="res://scripts/world/ground_blob.gd" id="21_c2n8d"]
-[ext_resource type="PackedScene" uid="uid://c86jhc4sep3wi" path="res://assets/nature/DeadTree_5.gltf" id="22_wy5fy"]
-[ext_resource type="Script" uid="uid://bgmhakjnbd81t" path="res://scripts/world/kit_tint.gd" id="23_gx4rg"]
-[ext_resource type="PackedScene" uid="uid://cygpbiohxw100" path="res://assets/nature/CommonTree_5.gltf" id="24_5dllo"]
-[ext_resource type="PackedScene" uid="uid://bx2p41esp0wts" path="res://assets/nature/Flower_3_Group.gltf" id="25_phcyf"]
-[ext_resource type="PackedScene" uid="uid://bqnsdg8wiyaro" path="res://assets/nature/Flower_4_Group.gltf" id="26_birbe"]
-[ext_resource type="PackedScene" uid="uid://b1sqyb0f7t2s2" path="res://assets/nature/Grass_Wispy_Tall.gltf" id="27_f1p13"]
-[ext_resource type="PackedScene" uid="uid://bhq1214jg4nwf" path="res://assets/nature/Grass_Wispy_Short.gltf" id="28_4obbf"]
-[ext_resource type="PackedScene" uid="uid://dcrrhhf1adsmg" path="res://assets/nature/Grass_Common_Short.gltf" id="29_ovcoh"]
-[ext_resource type="PackedScene" uid="uid://wl70ym8yu77c" path="res://assets/nature/DeadTree_2.gltf" id="30_ppx11"]
-[ext_resource type="PackedScene" uid="uid://dvb77hyj3qige" path="res://assets/nature/CommonTree_2.gltf" id="31_1yv1y"]
-[ext_resource type="PackedScene" uid="uid://djsm2swubsd0s" path="res://assets/nature/CommonTree_3.gltf" id="33_pjuso"]
-[ext_resource type="Script" uid="uid://dhb1xbwwcock4" path="res://scripts/world/cave_mouth.gd" id="34_vke2r"]
-[ext_resource type="PackedScene" uid="uid://bvy6x6v5mdlk2" path="res://assets/nature/CommonTree_4.gltf" id="35_swlj1"]
-[ext_resource type="Script" uid="uid://cekry3u87hbuf" path="res://scripts/world/unlock_area.gd" id="35_uit24"]
-[ext_resource type="Script" uid="uid://bcx22n37ahy8i" path="res://scripts/world/paper_lantern.gd" id="36_yysqy"]
-[ext_resource type="Script" uid="uid://q2si8dip6b34" path="res://scripts/world/floating_rock.gd" id="37_n5t1e"]
-[ext_resource type="Script" uid="uid://cwg3b2ryvk3rv" path="res://scripts/world/barrier.gd" id="37_ntx8l"]
-[ext_resource type="PackedScene" uid="uid://b8sllo4886fby" path="res://assets/nature/Pine_4.gltf" id="38_h6isl"]
-[ext_resource type="Script" uid="uid://bsnej5j7rsmj3" path="res://scripts/boat_model.gd" id="38_sm6fg"]
-[ext_resource type="Script" uid="uid://f61mefbi2wkh" path="res://scripts/world/fog_bank.gd" id="40_rm4vd"]
-[ext_resource type="PackedScene" uid="uid://b0xvr2p80qcp8" path="res://assets/nature/Bush_Common.gltf" id="41_41lik"]
-[ext_resource type="Script" uid="uid://qwwqqlyodc2y" path="res://scripts/world/bonus_spot.gd" id="41_rqtf5"]
-[ext_resource type="PackedScene" uid="uid://2xvpexmrxlbd" path="res://assets/nature/TwistedTree_4.gltf" id="42_1vm84"]
-[ext_resource type="PackedScene" uid="uid://d4gh80evs8ilm" path="res://assets/nature/Pine_1.gltf" id="42_jbvwl"]
-[ext_resource type="PackedScene" uid="uid://d2quvc5sn8jh7" path="res://assets/nature/Pine_3.gltf" id="43_sn1fb"]
-[ext_resource type="PackedScene" uid="uid://buwaujhnnqd35" path="res://assets/nature/Mushroom_Laetiporus.gltf" id="43_wu3dr"]
-[ext_resource type="PackedScene" uid="uid://blsmd22l5odb2" path="res://assets/nature/Mushroom_Common.gltf" id="44_cyx1q"]
-[ext_resource type="PackedScene" uid="uid://cu8s5wpdvistu" path="res://assets/nature/Fern_1.gltf" id="45_0dhbp"]
-[ext_resource type="PackedScene" uid="uid://dal0na55v14bd" path="res://assets/nature/Pine_2.gltf" id="45_vieuh"]
-[ext_resource type="PackedScene" uid="uid://dnwk1p0swlis8" path="res://assets/nature/DeadTree_4.gltf" id="46_jx0wj"]
-[ext_resource type="PackedScene" uid="uid://c2qhtbypx5v3k" path="res://assets/nature/Pine_5.gltf" id="46_yjja3"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_4w656"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_0.png" id="2_e71vb"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_1.png" id="3_rnkwl"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_2.png" id="4_vke2r"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_3.png" id="5_uit24"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_4.png" id="6_ruth0"]
+[ext_resource type="Texture2D" path="res://assets/textures/treeline_5.png" id="7_rm4vd"]
+[ext_resource type="Texture2D" path="res://assets/textures/mountains.png" id="8_pjyto"]
+[ext_resource type="Shader" path="res://shaders/sky.gdshader" id="9_sm6fg"]
+[ext_resource type="Script" path="res://scripts/planar_reflection.gd" id="10_b17eg"]
+[ext_resource type="Shader" path="res://shaders/water.gdshader" id="11_ntx8l"]
+[ext_resource type="Shader" path="res://shaders/mist.gdshader" id="12_uatky"]
+[ext_resource type="Shader" path="res://shaders/firefly.gdshader" id="13_rqtf5"]
+[ext_resource type="Script" path="res://scripts/world/reed_clump.gd" id="15_wu3dr"]
+[ext_resource type="Script" path="res://scripts/world/lake_prop.gd" id="16_cyx1q"]
+[ext_resource type="PackedScene" path="res://assets/nature/Rock_Medium_1.gltf" id="17_0dhbp"]
+[ext_resource type="PackedScene" path="res://assets/nature/Rock_Medium_2.gltf" id="18_jx0wj"]
+[ext_resource type="PackedScene" path="res://assets/nature/Rock_Medium_3.gltf" id="19_kkkcx"]
+[ext_resource type="Script" path="res://scripts/world/lily_patch.gd" id="20_34ol3"]
+[ext_resource type="Script" path="res://scripts/world/ground_blob.gd" id="21_c2n8d"]
+[ext_resource type="PackedScene" path="res://assets/nature/DeadTree_5.gltf" id="22_wy5fy"]
+[ext_resource type="Script" path="res://scripts/world/kit_tint.gd" id="23_gx4rg"]
+[ext_resource type="PackedScene" path="res://assets/nature/CommonTree_5.gltf" id="24_5dllo"]
+[ext_resource type="PackedScene" path="res://assets/nature/Flower_3_Group.gltf" id="25_phcyf"]
+[ext_resource type="PackedScene" path="res://assets/nature/Flower_4_Group.gltf" id="26_birbe"]
+[ext_resource type="PackedScene" path="res://assets/nature/Grass_Wispy_Tall.gltf" id="27_f1p13"]
+[ext_resource type="PackedScene" path="res://assets/nature/Grass_Wispy_Short.gltf" id="28_4obbf"]
+[ext_resource type="PackedScene" path="res://assets/nature/Grass_Common_Short.gltf" id="29_ovcoh"]
+[ext_resource type="PackedScene" path="res://assets/nature/DeadTree_2.gltf" id="30_ppx11"]
+[ext_resource type="PackedScene" path="res://assets/nature/CommonTree_2.gltf" id="31_1yv1y"]
+[ext_resource type="PackedScene" path="res://assets/nature/CommonTree_3.gltf" id="33_pjuso"]
+[ext_resource type="Script" path="res://scripts/world/cave_mouth.gd" id="34_vke2r"]
+[ext_resource type="PackedScene" path="res://assets/nature/CommonTree_4.gltf" id="35_swlj1"]
+[ext_resource type="Script" path="res://scripts/world/unlock_area.gd" id="35_uit24"]
+[ext_resource type="Script" path="res://scripts/world/paper_lantern.gd" id="36_yysqy"]
+[ext_resource type="Script" path="res://scripts/world/floating_rock.gd" id="37_n5t1e"]
+[ext_resource type="Script" path="res://scripts/world/barrier.gd" id="37_ntx8l"]
+[ext_resource type="PackedScene" path="res://assets/nature/Pine_4.gltf" id="38_h6isl"]
+[ext_resource type="Script" path="res://scripts/boat_model.gd" id="38_sm6fg"]
+[ext_resource type="Script" path="res://scripts/world/fog_bank.gd" id="40_rm4vd"]
+[ext_resource type="PackedScene" path="res://assets/nature/Bush_Common.gltf" id="41_41lik"]
+[ext_resource type="Script" path="res://scripts/world/bonus_spot.gd" id="41_rqtf5"]
+[ext_resource type="PackedScene" path="res://assets/nature/TwistedTree_4.gltf" id="42_1vm84"]
+[ext_resource type="PackedScene" path="res://assets/nature/Pine_1.gltf" id="42_jbvwl"]
+[ext_resource type="PackedScene" path="res://assets/nature/Pine_3.gltf" id="43_sn1fb"]
+[ext_resource type="PackedScene" path="res://assets/nature/Mushroom_Laetiporus.gltf" id="43_wu3dr"]
+[ext_resource type="PackedScene" path="res://assets/nature/Mushroom_Common.gltf" id="44_cyx1q"]
+[ext_resource type="PackedScene" path="res://assets/nature/Fern_1.gltf" id="45_0dhbp"]
+[ext_resource type="PackedScene" path="res://assets/nature/Pine_2.gltf" id="45_vieuh"]
+[ext_resource type="PackedScene" path="res://assets/nature/DeadTree_4.gltf" id="46_jx0wj"]
+[ext_resource type="PackedScene" path="res://assets/nature/Pine_5.gltf" id="46_yjja3"]
 [ext_resource type="PackedScene" path="res://scenes/boat.tscn" id="48_inymm"]
-[ext_resource type="Script" uid="uid://d1fl4pwdoxufd" path="res://scripts/world/waterway.gd" id="48_uatky"]
-[ext_resource type="Script" uid="uid://dmlomful35q8q" path="res://scripts/memory_place.gd" id="50_0arob"]
-[ext_resource type="PackedScene" uid="uid://b743fh1fx2dsa" path="res://assets/nature/TwistedTree_2.gltf" id="50_rm4vd"]
-[ext_resource type="Shader" uid="uid://ct56g0rvg4a3d" path="res://shaders/cave_rock.gdshader" id="50_ruth0"]
-[ext_resource type="Script" uid="uid://b72dh0b7oyn8i" path="res://scripts/world/spirit_lantern.gd" id="51_dij0e"]
-[ext_resource type="PackedScene" uid="uid://dgb3vnp460vek" path="res://assets/nature/Clover_1.gltf" id="51_pjyto"]
-[ext_resource type="Script" uid="uid://ca73qn0er3wwf" path="res://scripts/world/rock_wall.gd" id="51_rm4vd"]
-[ext_resource type="Script" uid="uid://cnkpwh8bojc8e" path="res://scripts/world/spirit_flame.gd" id="52_k1udn"]
-[ext_resource type="PackedScene" uid="uid://ce6044s1e85lk" path="res://assets/nature/CommonTree_1.gltf" id="53_rqtf5"]
-[ext_resource type="Script" uid="uid://y0wwgjjqqwq4" path="res://scripts/music.gd" id="53_wat4s"]
-[ext_resource type="Script" uid="uid://cmf5ilan6rirx" path="res://scripts/dialogue_box.gd" id="54_ywjan"]
-[ext_resource type="Shader" uid="uid://k65idysnh6bq" path="res://shaders/shift_post.gdshader" id="55_m74q3"]
-[ext_resource type="Script" uid="uid://c622jw8oar34p" path="res://scripts/world/spirit_trinket.gd" id="56_sm6fg"]
-[ext_resource type="Script" uid="uid://fn5biuan28ja" path="res://scripts/world/rynka_guide.gd" id="66_uatky"]
-[ext_resource type="Script" uid="uid://k8m0h26hb5b2" path="res://scripts/rynka_talk.gd" id="90_rtalk"]
+[ext_resource type="Script" path="res://scripts/world/waterway.gd" id="48_uatky"]
+[ext_resource type="Script" path="res://scripts/memory_place.gd" id="50_0arob"]
+[ext_resource type="PackedScene" path="res://assets/nature/TwistedTree_2.gltf" id="50_rm4vd"]
+[ext_resource type="Shader" path="res://shaders/cave_rock.gdshader" id="50_ruth0"]
+[ext_resource type="Script" path="res://scripts/world/spirit_lantern.gd" id="51_dij0e"]
+[ext_resource type="PackedScene" path="res://assets/nature/Clover_1.gltf" id="51_pjyto"]
+[ext_resource type="Script" path="res://scripts/world/rock_wall.gd" id="51_rm4vd"]
+[ext_resource type="Script" path="res://scripts/world/spirit_flame.gd" id="52_k1udn"]
+[ext_resource type="PackedScene" path="res://assets/nature/CommonTree_1.gltf" id="53_rqtf5"]
+[ext_resource type="Script" path="res://scripts/music.gd" id="53_wat4s"]
+[ext_resource type="Script" path="res://scripts/dialogue_box.gd" id="54_ywjan"]
+[ext_resource type="Shader" path="res://shaders/shift_post.gdshader" id="55_m74q3"]
+[ext_resource type="Script" path="res://scripts/world/spirit_trinket.gd" id="56_sm6fg"]
+[ext_resource type="Script" path="res://scripts/world/rynka_guide.gd" id="66_uatky"]
+[ext_resource type="Script" path="res://scripts/rynka_talk.gd" id="90_rtalk"]
+[ext_resource type="Script" path="res://scripts/world/mirror_bloom.gd" id="91_bloom"]
+[ext_resource type="Script" path="res://scripts/world/light_fish.gd" id="92_lfish"]
+[ext_resource type="Script" path="res://scripts/world/rod_pickup.gd" id="93_rod"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tko6h"]
 transparency = 2
@@ -74,6 +77,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("2_e71vb")
 texture_filter = 5
 texture_repeat = false
@@ -84,6 +88,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("3_rnkwl")
 texture_filter = 5
 texture_repeat = false
@@ -94,6 +99,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("4_vke2r")
 texture_filter = 5
 texture_repeat = false
@@ -104,6 +110,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("5_uit24")
 texture_filter = 5
 texture_repeat = false
@@ -114,6 +121,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("6_ruth0")
 texture_filter = 5
 texture_repeat = false
@@ -124,6 +132,7 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.007843138, 0.011764706, 0.03529412, 1)
 albedo_texture = ExtResource("7_rm4vd")
 texture_filter = 5
 texture_repeat = false
@@ -134,20 +143,21 @@ alpha_scissor_threshold = 0.4
 alpha_antialiasing_mode = 0
 cull_mode = 2
 shading_mode = 0
+albedo_color = Color(0.10980392, 0.08627451, 0.21960784, 1)
 albedo_texture = ExtResource("8_pjyto")
 texture_filter = 5
 texture_repeat = false
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_u81y6"]
 shader = ExtResource("9_sm6fg")
-shader_parameter/top_color = Color(0, 0, 0, 1)
-shader_parameter/mid_color = Color(0, 0, 0, 1)
-shader_parameter/horizon_color = Color(0, 0, 0, 1)
-shader_parameter/aurora_color = Color(0, 0, 0, 1)
-shader_parameter/moon_color = Color(0, 0, 0, 1)
+shader_parameter/top_color = Color(0.011764706, 0.023529412, 0.101960786, 1)
+shader_parameter/mid_color = Color(0.08235294, 0.07058824, 0.27058825, 1)
+shader_parameter/horizon_color = Color(0.3529412, 0.19607843, 0.4392157, 1)
+shader_parameter/aurora_color = Color(0.18431373, 0.83137256, 0.6039216, 1)
+shader_parameter/moon_color = Color(1, 0.8862745, 0.6901961, 1)
 shader_parameter/moon_dir = Vector3(0.35081574, 0.15694389, -0.9231993)
 shader_parameter/stars_amount = 1.0
-shader_parameter/aurora_amount = 0.4
+shader_parameter/aurora_amount = 0.38
 shader_parameter/moon_intensity = 2.6
 shader_parameter/moon_halo = 0.06
 
@@ -166,24 +176,29 @@ glow_enabled = true
 glow_intensity = 0.7
 glow_hdr_threshold = 1.1
 fog_enabled = true
-fog_density = 1.0
+fog_light_color = Color(0.16470589, 0.11764706, 0.2901961, 1)
+fog_density = 0.011
 fog_sky_affect = 0.0
 volumetric_fog_enabled = true
 volumetric_fog_density = 0.006
+volumetric_fog_albedo = Color(0.4152941, 0.38235295, 0.5031373, 1)
 volumetric_fog_anisotropy = 0.65
 volumetric_fog_length = 130.0
 volumetric_fog_sky_affect = 0.0
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_rqtf5"]
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_vjgyh"]
 render_priority = 0
 shader = ExtResource("11_ntx8l")
-shader_parameter/water_color = Color(0.02, 0.03, 0.12, 1)
-shader_parameter/moon_color = Color(1, 0.88, 0.7, 1)
+shader_parameter/reflection_tex = SubResource("ViewportTexture_rqtf5")
+shader_parameter/water_color = Color(0.023529412, 0.039215688, 0.13333334, 1)
+shader_parameter/moon_color = Color(1, 0.8862745, 0.6901961, 1)
 shader_parameter/moon_dir = Vector3(0.35081574, 0.15694389, -0.9231993)
 shader_parameter/moon_sparkle = 1.4
 shader_parameter/chop = 1.0
-shader_parameter/now = 0.0
-shader_parameter/rings = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/now = 0.05
+shader_parameter/rings = PackedVector4Array(0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0, 0, 0, -100, 0)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_d5iia"]
 size = Vector2(1200, 1200)
@@ -191,7 +206,7 @@ size = Vector2(1200, 1200)
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_asu84"]
 render_priority = 0
 shader = ExtResource("12_uatky")
-shader_parameter/mist_color = Color(0.36, 0.29, 0.54, 1)
+shader_parameter/mist_color = Color(0.35686275, 0.2901961, 0.5411765, 1)
 shader_parameter/opacity = 0.4
 shader_parameter/seed = 0.0
 
@@ -201,7 +216,7 @@ size = Vector2(500, 500)
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_off2o"]
 render_priority = 0
 shader = ExtResource("12_uatky")
-shader_parameter/mist_color = Color(0.36, 0.29, 0.54, 1)
+shader_parameter/mist_color = Color(0.35686275, 0.2901961, 0.5411765, 1)
 shader_parameter/opacity = 0.28
 shader_parameter/seed = 7.3
 
@@ -211,7 +226,7 @@ size = Vector2(500, 500)
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1iygd"]
 render_priority = 0
 shader = ExtResource("12_uatky")
-shader_parameter/mist_color = Color(0.36, 0.29, 0.54, 1)
+shader_parameter/mist_color = Color(0.35686275, 0.2901961, 0.5411765, 1)
 shader_parameter/opacity = 0.16
 shader_parameter/seed = 13.1
 
@@ -246,7 +261,7 @@ turbulence_influence_max = 0.08
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_5aa3q"]
 render_priority = 0
 shader = ExtResource("13_rqtf5")
-shader_parameter/color = Color(1, 0.76, 0.42, 1)
+shader_parameter/color = Color(1, 0.7647059, 0.41960785, 1)
 shader_parameter/intensity = 2.2
 
 [sub_resource type="QuadMesh" id="QuadMesh_bmvma"]
@@ -5477,8 +5492,8 @@ shader = ExtResource("55_m74q3")
 shader_parameter/shift_amount = 0.0
 shader_parameter/wave = 0.0
 shader_parameter/flash = 0.0
-shader_parameter/flash_color = Color(0.6, 1, 1, 1)
-shader_parameter/aspect = 1.777
+shader_parameter/flash_color = Color(0.18431373, 0.83137256, 0.6039216, 1)
+shader_parameter/aspect = 1.0
 shader_parameter/vignette = 0.7
 shader_parameter/grain = 0.018
 shader_parameter/wet = 0.0
@@ -5751,16 +5766,20 @@ environment = SubResource("Environment_mnw77")
 
 [node name="Moon" type="DirectionalLight3D" parent="." unique_id=1609100289]
 transform = Transform3D(-0.9347836, -0.055749256, 0.35081574, 0, 0.9876075, 0.15694389, -0.35521775, 0.14670856, -0.9231993, 0, 0, 0)
+light_color = Color(0.6039216, 0.6509804, 1, 1)
 light_energy = 0.45
 light_volumetric_fog_energy = 2.5
 
 [node name="Camera" type="Camera3D" parent="." unique_id=1825004478]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 14)
+transform = Transform3D(0.9999974, -6.070662e-05, 0.0022970107, 0, 0.99965096, 0.026419306, -0.0022978128, -0.026419237, 0.99964833, -0.0088, 1.702882, 14.682)
+cull_mask = 1048551
+current = true
 fov = 55.0
 near = 0.1
 far = 1200.0
 
 [node name="Reflection" type="Node" parent="." unique_id=1871662625 node_paths=PackedStringArray("main_camera")]
+process_priority = 100
 script = ExtResource("10_b17eg")
 main_camera = NodePath("../Camera")
 
@@ -6127,6 +6146,7 @@ mesh = SubResource("QuadMesh_ceu5l")
 
 [node name="ReedClump8" type="Node3D" parent="Lake/Reeds" unique_id=1718040257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.634758, 0, -25.242798)
+visible = false
 script = ExtResource("15_wu3dr")
 size = 4.831142830848694
 shape_seed = 8
@@ -6142,6 +6162,7 @@ block_radius = 1.3416327514648438
 
 [node name="ReedClump28" type="Node3D" parent="Lake/Reeds" unique_id=1765445885]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.077122, 0, -37.329536)
+visible = false
 script = ExtResource("15_wu3dr")
 size = 4.255995488166809
 shape_seed = 28
@@ -6244,6 +6265,7 @@ side = 1
 transform = Transform3D(-0.44699493, 0, 0.2730498, 0, 0.5237945, 0, -0.2730498, 0, -0.44699493, 0.2993455, 0.5188655, 0)
 
 [node name="ReflectionOnly" type="Node3D" parent="Lake/Islets/Islet2" unique_id=604792033]
+visible = false
 script = ExtResource("16_cyx1q")
 side = 2
 
@@ -6293,6 +6315,7 @@ side = 1
 transform = Transform3D(0.19787578, 0, 0.49411955, 0, 0.53226775, 0, -0.49411955, 0, 0.19787578, 0.3080113, 0.53388625, 0)
 
 [node name="ReflectionOnly" type="Node3D" parent="Lake/Islets/Islet7" unique_id=1138961555]
+visible = false
 script = ExtResource("16_cyx1q")
 side = 2
 
@@ -6361,7 +6384,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
 [node name="PaperLanterns" type="Node3D" parent="Lake" unique_id=2128185763]
 
 [node name="PaperLantern1" type="Node3D" parent="Lake/PaperLanterns" unique_id=1014991337]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1139646, 2.676125, -8.95719)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.00863, 2.8171206, -9.740827)
 script = ExtResource("36_yysqy")
 phase = 1.829076111316681
 side = 1
@@ -6377,7 +6400,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern4" type="Node3D" parent="Lake/PaperLanterns" unique_id=452167860]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.258858, 0.53322136, -31.495792)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.823017, 0.6473859, -33.243332)
 script = ExtResource("36_yysqy")
 phase = 2.1866155
 side = 1
@@ -6393,7 +6416,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern12" type="Node3D" parent="Lake/PaperLanterns" unique_id=194759631]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.112612, 1.4402897, -2.870196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.565054, 1.5737605, -1.2820952)
 script = ExtResource("36_yysqy")
 phase = 7.290129065513611
 side = 1
@@ -6409,7 +6432,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern13" type="Node3D" parent="Lake/PaperLanterns" unique_id=1171863882]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.071918, 2.6569686, -9.615908)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.20073, 2.6628962, -6.6188707)
 script = ExtResource("36_yysqy")
 phase = 6.232737302780151
 side = 1
@@ -6425,7 +6448,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern16" type="Node3D" parent="Lake/PaperLanterns" unique_id=1205937382]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.466595, 0.441862, -9.499303)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.663886, 0.49019238, -12.24823)
 script = ExtResource("36_yysqy")
 phase = 2.7235627
 side = 1
@@ -6441,7 +6464,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern18" type="Node3D" parent="Lake/PaperLanterns" unique_id=160883850]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.591675, 2.1268747, -43.27781)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.28551, 2.2338874, -45.193096)
 script = ExtResource("36_yysqy")
 phase = 2.257253974676132
 side = 1
@@ -6457,7 +6480,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern20" type="Node3D" parent="Lake/PaperLanterns" unique_id=1564019742]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.259996, 2.2658153, -34.6402)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.931103, 2.2872121, -37.563164)
 script = ExtResource("36_yysqy")
 phase = 2.9084834456443787
 side = 1
@@ -6473,7 +6496,7 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_idhsh")
 
 [node name="PaperLantern27" type="Node3D" parent="Lake/PaperLanterns" unique_id=256496936]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.290497, 1.9495246, -14.1575575)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.41029, 1.9815718, -17.0242)
 script = ExtResource("36_yysqy")
 phase = 2.836310565471649
 side = 1
@@ -6492,6 +6515,7 @@ mesh = SubResource("QuadMesh_idhsh")
 
 [node name="FloatingRock1" type="Node3D" parent="Lake/FloatingRocks" unique_id=1234221783]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.776203, 19.445961, -117.36921)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.00058983563, 0.020461928)
 phase = 0.47287962
@@ -6511,6 +6535,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock2" type="Node3D" parent="Lake/FloatingRocks" unique_id=559006018]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 53.33011, 17.586666, -36.2027)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.009671569, -0.022006962)
 phase = 1.3969469368457794
@@ -6530,6 +6555,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock3" type="Node3D" parent="Lake/FloatingRocks" unique_id=732404225]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.389206, 17.30206, -22.425367)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.04382963, 0.062691376)
 phase = 3.7576296
@@ -6549,6 +6575,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock4" type="Node3D" parent="Lake/FloatingRocks" unique_id=1529376874]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.39245, 26.727175, 42.481346)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.062904075, -0.03857216)
 phase = 1.8133156
@@ -6568,6 +6595,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock5" type="Node3D" parent="Lake/FloatingRocks" unique_id=1963357711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.698242, 20.237902, 52.842003)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.028235102, 0.14713448)
 phase = 5.221993803977966
@@ -6587,6 +6615,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock6" type="Node3D" parent="Lake/FloatingRocks" unique_id=2107121883]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9152129, 28.83168, 116.13937)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.08663422, 0.03515627)
 phase = 4.514279007911682
@@ -6606,6 +6635,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock7" type="Node3D" parent="Lake/FloatingRocks" unique_id=1669961134]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.697094, 30.134724, 105.79762)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.018178642, -0.12613727)
 phase = 3.9139552
@@ -6625,6 +6655,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock8" type="Node3D" parent="Lake/FloatingRocks" unique_id=1878897697]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -94.48579, 24.766413, 84.18639)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.06940015, 0.025067175)
 phase = 0.5709980428218842
@@ -6644,6 +6675,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock9" type="Node3D" parent="Lake/FloatingRocks" unique_id=1924766386]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.16223, 25.743126, 21.204403)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.029477429, -3.0219555e-05)
 phase = 3.1638715
@@ -6663,6 +6695,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock10" type="Node3D" parent="Lake/FloatingRocks" unique_id=1934585530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99.00102, 26.200237, -25.98383)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.01021682, 0.0020497977)
 phase = 5.171609044075012
@@ -6682,6 +6715,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock11" type="Node3D" parent="Lake/FloatingRocks" unique_id=1381813450]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.58721, 33.65322, -89.27715)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(-0.0544955, 0.057429492)
 phase = 0.6670205444097519
@@ -6701,6 +6735,7 @@ mesh = SubResource("PrismMesh_ec14y")
 
 [node name="FloatingRock12" type="Node3D" parent="Lake/FloatingRocks" unique_id=2136497722]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.815895, 29.81544, -74.995384)
+visible = false
 script = ExtResource("37_n5t1e")
 spin = Vector2(0.020825064, 0.0025666058)
 phase = 3.0901161432266235
@@ -7254,6 +7289,7 @@ transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.45923716, 0)
 
 [node name="TreeMaze" type="Node3D" parent="Lake" unique_id=1156062110]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54, 0, 18)
+visible = false
 script = ExtResource("35_uit24")
 
 [node name="Island" type="Node3D" parent="Lake/TreeMaze" unique_id=411800309]
@@ -7291,6 +7327,7 @@ transform = Transform3D(0.58687705, 0, -0.54366845, 0, 0.8, 0, 0.54366845, 0, 0.
 
 [node name="Outer1Thorns" type="Node3D" parent="Lake/TreeMaze/Rings" unique_id=2042841945]
 transform = Transform3D(0.37092054, 0, 0.9286646, 0, 1, 0, -0.9286646, 0, 0.37092054, 16.715963, 0, 6.6765685)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 7.668583470577034
 side = 2
@@ -7855,6 +7892,7 @@ transform = Transform3D(0.5254351, 0, 0.16253613, 0, 0.55, 0, -0.16253613, 0, 0.
 
 [node name="FogArea" type="Node3D" parent="Lake" unique_id=798077181]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 42)
+visible = false
 script = ExtResource("35_uit24")
 appears_after = "tree"
 
@@ -7946,6 +7984,7 @@ transform = Transform3D(-1.138939, 0, -0.1491556, 0, 1.1486642, 0, 0.1491556, 0,
 
 [node name="LastDay" type="Node3D" parent="Lake" unique_id=1954838922]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.71065, 0, -68.27505)
+visible = false
 script = ExtResource("35_uit24")
 appears_after = "fog"
 
@@ -8434,6 +8473,7 @@ mesh = SubResource("ArrayMesh_hiwvf")
 
 [node name="Ring21" type="Node3D" parent="Lake/LastDay" unique_id=278315248]
 transform = Transform3D(0.19866933, 0, 0.9800666, 0, 1, 0, -0.9800666, 0, 0.19866933, 24.501665, 0, 4.9667335)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8461,6 +8501,7 @@ mesh = SubResource("ArrayMesh_a1n43")
 
 [node name="Ring22" type="Node3D" parent="Lake/LastDay" unique_id=500119214]
 transform = Transform3D(0.4193331, 0, 0.90783244, 0, 1, 0, -0.90783244, 0, 0.4193331, 22.69581, 0, 10.483327)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8488,6 +8529,7 @@ mesh = SubResource("ArrayMesh_0abf2")
 
 [node name="Ring23" type="Node3D" parent="Lake/LastDay" unique_id=80256557]
 transform = Transform3D(0.61739045, 0, 0.78665686, 0, 1, 0, -0.78665686, 0, 0.61739045, 19.666422, 0, 15.434761)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8515,6 +8557,7 @@ mesh = SubResource("ArrayMesh_utcts")
 
 [node name="Ring24" type="Node3D" parent="Lake/LastDay" unique_id=1952095984]
 transform = Transform3D(0.78216416, 0, 0.6230724, 0, 1, 0, -0.6230724, 0, 0.78216416, 15.57681, 0, 19.554106)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8542,6 +8585,7 @@ mesh = SubResource("ArrayMesh_idhsh")
 
 [node name="Ring25" type="Node3D" parent="Lake/LastDay" unique_id=111257741]
 transform = Transform3D(0.9047712, 0, 0.42589793, 0, 1, 0, -0.42589793, 0, 0.9047712, 10.647448, 0, 22.61928)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8569,6 +8613,7 @@ mesh = SubResource("ArrayMesh_hb81y")
 
 [node name="Ring26" type="Node3D" parent="Lake/LastDay" unique_id=531764011]
 transform = Transform3D(0.9786018, 0, 0.20576316, 0, 1, 0, -0.20576316, 0, 0.9786018, 5.144079, 0, 24.465046)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8596,6 +8641,7 @@ mesh = SubResource("ArrayMesh_22udi")
 
 [node name="Ring27" type="Node3D" parent="Lake/LastDay" unique_id=1694258036]
 transform = Transform3D(0.99967575, 0, -0.025464322, 0, 1, 0, 0.025464322, 0, 0.99967575, -0.63660806, 0, 24.991894)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8623,6 +8669,7 @@ mesh = SubResource("ArrayMesh_d635n")
 
 [node name="Ring28" type="Node3D" parent="Lake/LastDay" unique_id=1931594052]
 transform = Transform3D(0.96685684, 0, -0.25531903, 0, 1, 0, 0.25531903, 0, 0.96685684, -6.3829756, 0, 24.171421)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8650,6 +8697,7 @@ mesh = SubResource("ArrayMesh_0bk8h")
 
 [node name="Ring29" type="Node3D" parent="Lake/LastDay" unique_id=352620370]
 transform = Transform3D(0.8819145, 0, -0.4714094, 0, 1, 0, 0.4714094, 0, 0.8819145, -11.785235, 0, 22.047863)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8677,6 +8725,7 @@ mesh = SubResource("ArrayMesh_m5f57")
 
 [node name="Ring210" type="Node3D" parent="Lake/LastDay" unique_id=2048149417]
 transform = Transform3D(0.7494279, 0, -0.66208595, 0, 1, 0, 0.66208595, 0, 0.7494279, -16.552149, 0, 18.735699)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8704,6 +8753,7 @@ mesh = SubResource("ArrayMesh_4dwmn")
 
 [node name="Ring211" type="Node3D" parent="Lake/LastDay" unique_id=560649283]
 transform = Transform3D(0.57653946, 0, -0.8170693, 0, 1, 0, 0.8170693, 0, 0.57653946, -20.426733, 0, 14.4134865)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8731,6 +8781,7 @@ mesh = SubResource("ArrayMesh_wm7i3")
 
 [node name="Ring212" type="Node3D" parent="Lake/LastDay" unique_id=1782183446]
 transform = Transform3D(0.37256956, 0, -0.92800426, 0, 1, 0, 0.92800426, 0, 0.37256956, -23.200108, 0, 9.3142395)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8758,6 +8809,7 @@ mesh = SubResource("ArrayMesh_nckbc")
 
 [node name="Ring213" type="Node3D" parent="Lake/LastDay" unique_id=696387467]
 transform = Transform3D(0.14851436, 0, -0.98891026, 0, 1, 0, 0.98891026, 0, 0.14851436, -24.722757, 0, 3.71286)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8785,6 +8837,7 @@ mesh = SubResource("ArrayMesh_d8xcs")
 
 [node name="Ring221" type="Node3D" parent="Lake/LastDay" unique_id=488070697]
 transform = Transform3D(-0.9899601, 0, 0.1413473, 0, 1, 0, -0.1413473, 0, -0.9899601, 3.5336852, 0, -24.749002)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8812,6 +8865,7 @@ mesh = SubResource("ArrayMesh_pnym5")
 
 [node name="Ring222" type="Node3D" parent="Lake/LastDay" unique_id=643547222]
 transform = Transform3D(-0.9306786, 0, 0.3658378, 0, 1, 0, -0.3658378, 0, -0.9306786, 9.1459465, 0, -23.266966)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8839,6 +8893,7 @@ mesh = SubResource("ArrayMesh_p03h6")
 
 [node name="Ring223" type="Node3D" parent="Lake/LastDay" unique_id=1821409021]
 transform = Transform3D(-0.82122403, 0, 0.5706059, 0, 1, 0, -0.5706059, 0, -0.82122403, 14.265148, 0, -20.530602)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8866,6 +8921,7 @@ mesh = SubResource("ArrayMesh_abbrq")
 
 [node name="Ring224" type="Node3D" parent="Lake/LastDay" unique_id=1309612391]
 transform = Transform3D(-0.66749704, 0, 0.74461246, 0, 1, 0, -0.74461246, 0, -0.66749704, 18.61531, 0, -16.687426)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8893,6 +8949,7 @@ mesh = SubResource("ArrayMesh_bwis2")
 
 [node name="Ring225" type="Node3D" parent="Lake/LastDay" unique_id=1569957900]
 transform = Transform3D(-0.47778508, 0, 0.87847674, 0, 1, 0, -0.87847674, 0, -0.47778508, 21.961918, 0, -11.944628)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8920,6 +8977,7 @@ mesh = SubResource("ArrayMesh_twex2")
 
 [node name="Ring226" type="Node3D" parent="Lake/LastDay" unique_id=518313964]
 transform = Transform3D(-0.26231575, 0, 0.9649821, 0, 1, 0, -0.9649821, 0, -0.26231575, 24.124552, 0, -6.5578923)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -8947,6 +9005,7 @@ mesh = SubResource("ArrayMesh_rh1eg")
 
 [node name="Ring227" type="Node3D" parent="Lake/LastDay" unique_id=182086752]
 transform = Transform3D(-0.032704763, 0, 0.99946505, 0, 1, 0, -0.99946505, 0, -0.032704763, 24.986626, 0, -0.8176183)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.417764173314431
 side = 2
@@ -9365,6 +9424,7 @@ mesh = SubResource("ArrayMesh_7ljty")
 
 [node name="Ring41" type="Node3D" parent="Lake/LastDay" unique_id=421571937]
 transform = Transform3D(0.19866933, 0, 0.9800666, 0, 1, 0, -0.9800666, 0, 0.19866933, 12.740866, 0, 2.5827012)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9392,6 +9452,7 @@ mesh = SubResource("ArrayMesh_sxhyu")
 
 [node name="Ring42" type="Node3D" parent="Lake/LastDay" unique_id=1785700958]
 transform = Transform3D(0.6042298, 0, 0.7968101, 0, 1, 0, -0.7968101, 0, 0.6042298, 10.358531, 0, 7.8549876)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9419,6 +9480,7 @@ mesh = SubResource("ArrayMesh_k4n35")
 
 [node name="Ring43" type="Node3D" parent="Lake/LastDay" unique_id=569594995]
 transform = Transform3D(0.8901152, 0, 0.45573556, 0, 1, 0, -0.45573556, 0, 0.8901152, 5.9245625, 0, 11.571498)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9446,6 +9508,7 @@ mesh = SubResource("ArrayMesh_xnvgk")
 
 [node name="Ring44" type="Node3D" parent="Lake/LastDay" unique_id=736214508]
 transform = Transform3D(0.99970233, 0, 0.024397055, 0, 1, 0, -0.024397055, 0, 0.99970233, 0.3171617, 0, 12.99613)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9473,6 +9536,7 @@ mesh = SubResource("ArrayMesh_8nef1")
 
 [node name="Ring45" type="Node3D" parent="Lake/LastDay" unique_id=791916514]
 transform = Transform3D(0.9112862, 0, -0.4117736, 0, 1, 0, 0.4117736, 0, 0.9112862, -5.353057, 0, 11.846721)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9500,6 +9564,7 @@ mesh = SubResource("ArrayMesh_r5dif")
 
 [node name="Ring46" type="Node3D" parent="Lake/LastDay" unique_id=1920035654]
 transform = Transform3D(0.6423786, 0, -0.7663874, 0, 1, 0, 0.7663874, 0, 0.6423786, -9.9630375, 0, 8.350923)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9527,6 +9592,7 @@ mesh = SubResource("ArrayMesh_5w7i7")
 
 [node name="Ring47" type="Node3D" parent="Lake/LastDay" unique_id=540135753]
 transform = Transform3D(0.24624005, 0, -0.9692089, 0, 1, 0, 0.9692089, 0, 0.24624005, -12.599715, 0, 3.2011209)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9554,6 +9620,7 @@ mesh = SubResource("ArrayMesh_an72e")
 
 [node name="Ring48" type="Node3D" parent="Lake/LastDay" unique_id=259007065]
 transform = Transform3D(-0.1986693, 0, -0.9800666, 0, 1, 0, 0.9800666, 0, -0.1986693, -12.740866, 0, -2.5827012)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9581,6 +9648,7 @@ mesh = SubResource("ArrayMesh_278y7")
 
 [node name="Ring49" type="Node3D" parent="Lake/LastDay" unique_id=2126824524]
 transform = Transform3D(-0.60422975, 0, -0.79681015, 0, 1, 0, 0.79681015, 0, -0.60422975, -10.358531, 0, -7.8549876)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9608,6 +9676,7 @@ mesh = SubResource("ArrayMesh_1teer")
 
 [node name="Ring410" type="Node3D" parent="Lake/LastDay" unique_id=1260705027]
 transform = Transform3D(-0.89011526, 0, -0.4557355, 0, 1, 0, 0.4557355, 0, -0.89011526, -5.9245625, 0, -11.571498)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9635,6 +9704,7 @@ mesh = SubResource("ArrayMesh_ctxsq")
 
 [node name="Ring411" type="Node3D" parent="Lake/LastDay" unique_id=1646513132]
 transform = Transform3D(-0.99970233, 0, -0.02439701, 0, 1, 0, 0.02439701, 0, -0.99970233, -0.3171617, 0, -12.99613)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9662,6 +9732,7 @@ mesh = SubResource("ArrayMesh_58oct")
 
 [node name="Ring412" type="Node3D" parent="Lake/LastDay" unique_id=1146114799]
 transform = Transform3D(-0.9112862, 0, 0.41177365, 0, 1, 0, -0.41177365, 0, -0.9112862, 5.353057, 0, -11.846721)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9689,6 +9760,7 @@ mesh = SubResource("ArrayMesh_u42q1")
 
 [node name="Ring413" type="Node3D" parent="Lake/LastDay" unique_id=537844915]
 transform = Transform3D(-0.6423786, 0, 0.76638746, 0, 1, 0, -0.76638746, 0, -0.6423786, 9.9630375, 0, -8.350923)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9716,6 +9788,7 @@ mesh = SubResource("ArrayMesh_lnsqw")
 
 [node name="Ring414" type="Node3D" parent="Lake/LastDay" unique_id=888042654]
 transform = Transform3D(-0.24624, 0, 0.9692089, 0, 1, 0, -0.9692089, 0, -0.24624, 12.599715, 0, -3.2011209)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 6.434386356666759
 side = 2
@@ -9933,57 +10006,57 @@ script = ExtResource("41_rqtf5")
 dialogue_key = "bonus_lanterns"
 
 [node name="Lantern1" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=316707511]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6551683, 0, 0.21361859)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29342103, -0.14465037, 0.76220757)
 script = ExtResource("36_yysqy")
 phase = 4.890288432485227
 
 [node name="Lantern2" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=1949576104]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6508718, 0, 1.5817081)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4316752, 0.050839067, 4.479485)
 script = ExtResource("36_yysqy")
 phase = 0.2558016655432765
 
 [node name="Lantern3" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=115786704]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3838946, 0, 3.222137)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47683287, -0.05697802, 0.3611927)
 script = ExtResource("36_yysqy")
 phase = 3.4412559503060645
 
 [node name="Lantern4" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=1101698293]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7249857, 0, 3.3795295)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1503186, 0.1397508, 2.5279076)
 script = ExtResource("36_yysqy")
 phase = 1.8526299056547095
 
 [node name="Lantern5" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=762418584]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1532667, 0, 6.4121976)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.978589, -0.14494106, 5.399223)
 script = ExtResource("36_yysqy")
 phase = 4.361962754011498
 
 [node name="Lantern6" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=1582044216]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9138255, 0, 3.5908337)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.117576, 0.13486078, 2.5082953)
 script = ExtResource("36_yysqy")
 phase = 1.933973019453331
 
 [node name="Lantern7" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=320099491]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7383592, 0, -1.3610743)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6079884, 0.0188422, 1.6362838)
 script = ExtResource("36_yysqy")
 phase = 0.035972778136315
 
 [node name="Lantern8" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=2131499897]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.019399, 0, -4.1499)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.915784, -0.14754665, -4.935878)
 script = ExtResource("36_yysqy")
 phase = 4.441304314997411
 
 [node name="Lantern9" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=605874610]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54004306, 0, -6.6678843)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1247609, 0.06847387, -9.212791)
 script = ExtResource("36_yysqy")
 phase = 2.577569152432747
 
 [node name="Lantern10" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=1905896697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56165177, 0, -2.2939003)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2687678, -0.13694403, -1.3037989)
 script = ExtResource("36_yysqy")
 phase = 5.042730020323533
 
 [node name="Lantern11" type="Node3D" parent="Lake/Bonus/LanternCove" unique_id=394213987]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1487293, 0, -3.6393352)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7528274, -0.11195094, -1.837479)
 script = ExtResource("36_yysqy")
 phase = 5.350665428280726
 
@@ -10335,6 +10408,7 @@ transform = Transform3D(0.6350345, 0, 1.2476903, 0, 1.4, 0, -1.2476903, 0, 0.635
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15)
 
 [node name="Boat" parent="." unique_id=2116316761 instance=ExtResource("48_inymm")]
+transform = Transform3D(0.9999991, -0.0013495439, 0, 0.0013495435, 0.99999875, -0.0008748213, 1.1806097e-06, 0.0008748205, 0.99999964, 0, -0.017526248, 15)
 
 [node name="Memories" type="Node3D" parent="." unique_id=621560326]
 
@@ -10346,17 +10420,21 @@ dialogue_scene = "memory_jetty"
 dialogue_after = "rynka_jetty_after_scene"
 
 [node name="Fragment" type="Node3D" parent="Memories/JettyMemory" unique_id=1128783393]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9073486e-06, 1, -6.499756)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 1, -13)
+visible = false
 script = ExtResource("51_dij0e")
 
 [node name="DropPoint" type="Marker3D" parent="Memories/JettyMemory" unique_id=1612595162]
 
 [node name="Scene" type="Node3D" parent="Memories/JettyMemory" unique_id=2075077894]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.58, 0.42)
+visible = false
 
 [node name="Hender" type="Node3D" parent="Memories/JettyMemory/Scene" unique_id=1607079706]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, 0)
 script = ExtResource("52_k1udn")
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 1.3
@@ -10364,7 +10442,8 @@ flame_seed = 1.3
 [node name="Rynka" type="Node3D" parent="Memories/JettyMemory/Scene" unique_id=20292541]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0, 0)
 script = ExtResource("52_k1udn")
-color = Color(1, 0.4392157, 0.78431374, 1)
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 4.7
@@ -10375,7 +10454,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 1.85, -4.2)
 [node name="Route" type="Path3D" parent="Memories/JettyMemory" unique_id=322459589]
 curve = SubResource("Curve3D_qwt6e")
 
-[node name="MusicBoxMemory" type="Node3D" parent="Memories" unique_id=351148248]
+[node name="MusicBoxMemory" type="Node3D" parent="Memories" unique_id=351148248 node_paths=PackedStringArray("showcase")]
 transform = Transform3D(-0.86824316, 0, 0.49613893, 0, 1, 0, -0.49613893, 0, -0.86824316, 24, 0, -48)
 script = ExtResource("50_0arob")
 memory_id = "house"
@@ -10383,9 +10462,11 @@ dialogue_found = "rynka_house_music_box"
 dialogue_scene = "memory_house"
 dialogue_after = "rynka_house_after_scene"
 hangs_on_boat = false
+showcase = NodePath("../../Lake/CaveEntrance")
 
 [node name="Fragment" type="Node3D" parent="Memories/MusicBoxMemory" unique_id=1528878762]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -323.03607, 0.9, 132.0722)
+visible = false
 script = ExtResource("56_sm6fg")
 
 [node name="DropPoint" type="Marker3D" parent="Memories/MusicBoxMemory" unique_id=152830294]
@@ -10393,10 +10474,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.5)
 
 [node name="Scene" type="Node3D" parent="Memories/MusicBoxMemory" unique_id=664844847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.804, -1)
+visible = false
 
 [node name="Hender" type="Node3D" parent="Memories/MusicBoxMemory/Scene" unique_id=14823902]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
 script = ExtResource("52_k1udn")
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 2.1
@@ -10404,7 +10488,8 @@ flame_seed = 2.1
 [node name="Rynka" type="Node3D" parent="Memories/MusicBoxMemory/Scene" unique_id=566544741]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0, 0)
 script = ExtResource("52_k1udn")
-color = Color(1, 0.4392157, 0.78431374, 1)
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 5.300000000000001
@@ -10427,9 +10512,11 @@ dialogue_scene = "memory_tree"
 dialogue_after = "rynka_tree_after_scene"
 fragment_in_reflection = false
 hangs_on_boat = false
+exit_radius = 21.0
 
 [node name="Fragment" type="Node3D" parent="Memories/TreeMemory" unique_id=1644493946]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.624855, 0.9, 13.986225)
+visible = false
 script = ExtResource("56_sm6fg")
 kind = 1
 
@@ -10438,21 +10525,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.4)
 
 [node name="Scene" type="Node3D" parent="Memories/TreeMemory" unique_id=259059387]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.22, -3.9)
+visible = false
 
 [node name="Hender" type="Node3D" parent="Memories/TreeMemory/Scene" unique_id=1098154310]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 script = ExtResource("52_k1udn")
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 0.7
-
-[node name="Rynka" type="Node3D" parent="Memories/TreeMemory/Scene" unique_id=471336747]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0, 0)
-script = ExtResource("52_k1udn")
-color = Color(1, 0.4392157, 0.78431374, 1)
-energy = 0.8
-size = Vector2(0.5, 0.75)
-flame_seed = 3.9
 
 [node name="SceneCamera" type="Marker3D" parent="Memories/TreeMemory" unique_id=925257068]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.9, -7.6)
@@ -10470,27 +10552,23 @@ memory_id = "fog"
 dialogue_scene = "memory_fog"
 dialogue_after = "rynka_fog_reveal"
 hangs_on_boat = false
+hint_radius = 0.0
 reveals_colors = true
 
 [node name="DropPoint" type="Marker3D" parent="Memories/FogMemory" unique_id=525180501]
 
 [node name="Scene" type="Node3D" parent="Memories/FogMemory" unique_id=19769303]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 3)
+visible = false
 
 [node name="Hender" type="Node3D" parent="Memories/FogMemory/Scene" unique_id=951480392]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 script = ExtResource("52_k1udn")
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.8
 size = Vector2(0.5, 0.75)
 flame_seed = 5.3
-
-[node name="Rynka" type="Node3D" parent="Memories/FogMemory/Scene" unique_id=344256385]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0, 0)
-script = ExtResource("52_k1udn")
-color = Color(1, 0.4392157, 0.78431374, 1)
-energy = 0.8
-size = Vector2(0.5, 0.75)
-flame_seed = 8.5
 
 [node name="SceneCamera" type="Marker3D" parent="Memories/FogMemory" unique_id=2010628127]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 1.9, -3.5)
@@ -10506,16 +10584,20 @@ dialogue_found = "rynka_last_way"
 dialogue_scene = "memory_last"
 drop_radius = 3.6
 hangs_on_boat = false
+hint_radius = 0.0
 final = true
 
 [node name="DropPoint" type="Marker3D" parent="Memories/LastMemory" unique_id=1945279526]
 
 [node name="Scene" type="Node3D" parent="Memories/LastMemory" unique_id=1677395366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 1.6)
+visible = false
 
 [node name="Hender" type="Node3D" parent="Memories/LastMemory/Scene" unique_id=727521411]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
 script = ExtResource("52_k1udn")
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.9
 size = Vector2(0.5, 0.75)
 flame_seed = 5.3
@@ -10523,7 +10605,8 @@ flame_seed = 5.3
 [node name="Rynka" type="Node3D" parent="Memories/LastMemory/Scene" unique_id=1830052398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0, 0)
 script = ExtResource("52_k1udn")
-color = Color(1, 0.4392157, 0.78431374, 1)
+color = Color(0.8392157, 0.8666667, 0.9098039, 1)
+spark_color = Color(0.9035294, 0.92, 0.9458824, 1)
 energy = 0.9
 size = Vector2(0.5, 0.75)
 flame_seed = 8.5
@@ -10554,11 +10637,12 @@ transform = Transform3D(0.99607265, 0.019135075, -0.08644734, 0, 0.9763671, 0.21
 script = ExtResource("53_wat4s")
 
 [node name="Dialogue" type="CanvasLayer" parent="." unique_id=1348419792]
+layer = 5
 script = ExtResource("54_ywjan")
 
 [node name="RynkaTalk" type="Node" parent="Dialogue" unique_id=11679417]
 script = ExtResource("90_rtalk")
-lines = Array[String](["rynka_comment_1", "rynka_question_1", "rynka_comment_2", "rynka_comment_3", "rynka_question_2", "rynka_comment_4"])
+lines = Array[String](["rynka_comment_1", "rynka_comment_2", "rynka_comment_5", "rynka_question_1", "rynka_comment_3", "rynka_comment_6", "rynka_comment_7", "rynka_comment_4", "rynka_question_2", "rynka_comment_8", "rynka_comment_9", "rynka_comment_10", "rynka_question_3", "rynka_comment_11", "rynka_comment_12"])
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=80468777]
 
@@ -10593,7 +10677,7 @@ alignment = 1
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0.6, 0.5, 1, 0.6)
 theme_override_font_sizes/font_size = 64
-text = "T H E   R E F L E C T I O N"
+text = "T W O   S H O R E S"
 horizontal_alignment = 1
 
 [node name="Subtitle" type="Label" parent="UI/Title" unique_id=918259209]
@@ -10603,6 +10687,7 @@ text = "Game Off 2026 · SHIFT"
 horizontal_alignment = 1
 
 [node name="Hint" type="Label" parent="UI" unique_id=183437644]
+modulate = Color(1, 1, 1, 0)
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -10651,6 +10736,7 @@ material = SubResource("StandardMaterial3D_yvsr8")
 script = ExtResource("48_uatky")
 
 [node name="Cave" type="Node3D" parent="." unique_id=1494680544]
+visible = false
 
 [node name="CaveStart" type="Marker3D" parent="Cave" unique_id=1498962712]
 transform = Transform3D(-0.31622782, 0, -0.94868326, 0, 1, 0, 0.94868326, 0, -0.31622782, 307.8, 0, 2.6)
@@ -10753,6 +10839,7 @@ mesh = SubResource("ArrayMesh_tko6h")
 
 [node name="SpiritThorns1" type="Node3D" parent="Cave" unique_id=1692269061]
 transform = Transform3D(0.62469506, 0, 0.7808688, 0, 1, 0, -0.7808688, 0, 0.62469506, 339, 0, 4)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 7.5
 side = 2
@@ -10803,6 +10890,7 @@ mesh = SubResource("ArrayMesh_3exxq")
 
 [node name="SpiritThorns2" type="Node3D" parent="Cave" unique_id=1516178440]
 transform = Transform3D(-0.62469506, 0, 0.7808688, 0, 1, 0, -0.7808688, 0, -0.62469506, 360, 0, -2.8000002)
+visible = false
 script = ExtResource("37_ntx8l")
 width = 7.5
 side = 2
@@ -11252,3 +11340,46 @@ transform = Transform3D(1.1554478, 0, -0.7111362, 0, 1.3567514, 0, 0.7111362, 0,
 
 [node name="Rock2" parent="Shores/CaveInlet" unique_id=1817477217 instance=ExtResource("19_kkkcx")]
 transform = Transform3D(-0.29359382, 0, 1.7535826, 0, 1.7779902, 0, -1.7535826, 0, -0.29359382, 110.1026, 0.35, 16.425665)
+
+[node name="Wonders" type="Node3D" parent="Lake"]
+
+[node name="Blooms1" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
+script = ExtResource("91_bloom")
+pattern_seed = 1
+
+[node name="Blooms2" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -20)
+script = ExtResource("91_bloom")
+pattern_seed = 2
+
+[node name="Blooms3" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 15)
+script = ExtResource("91_bloom")
+pattern_seed = 3
+
+[node name="Blooms4" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 45)
+script = ExtResource("91_bloom")
+pattern_seed = 4
+
+[node name="LightFish1" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -6)
+script = ExtResource("92_lfish")
+
+[node name="LightFish2" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 5)
+script = ExtResource("92_lfish")
+
+[node name="LightFish3" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 0, -45)
+script = ExtResource("92_lfish")
+
+[node name="LightFish4" type="Node3D" parent="Lake/Wonders"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 35)
+script = ExtResource("92_lfish")
+
+[node name="FishingRod" type="Node3D" parent="Lake/Bonus/SunkenPier"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0, 7.4)
+script = ExtResource("93_rod")
+side = 2

@@ -47,13 +47,23 @@ float shape(vec2 p, float top) {
 	return (w - abs(p.x)) / RADIUS;
 }
 
-// Two pointed ears leaning slightly outward, rising from the flame's shoulders
+// Two slim pointed ears leaning outward, growing out of the flame's shoulders
+// (their base sinks into the body, so they never float apart from it)
 float ear_shape(vec2 p) {
-	float k = (p.y - 0.42) / 0.4;                 // 0 at the base of an ear, 1 at its tip
-	if (k < 0.0 || k > 1.0) return -1.0;
-	float x = abs(p.x) - 0.2 - k * 0.07;
-	float w = 0.15 * (1.0 - k);
-	return (w - abs(x)) / 0.55;
+	const float BASE = 0.38;                       // where the ears start (in the head)
+	const float HEIGHT = 0.3;
+	float k = (p.y - BASE) / HEIGHT;               // 0 at the base of an ear, 1 at its tip
+	if (k > 1.0 || k < -0.25) return -1.0;         // nothing below the head (it would poke out under the flame)
+	k = max(k, 0.0);
+	float x = abs(p.x) - 0.15 - k * 0.13;          // leaning outward
+	float w = 0.14 * pow(1.0 - k, 1.1);            // narrowing to a sharp tip
+	return (w - abs(x)) / 0.3;
+}
+
+// Smooth union of two shapes: no seam or gap where they meet
+float smooth_max(float a, float b, float k) {
+	float h = max(k - abs(a - b), 0.0) / k;
+	return max(a, b) + h * h * k * 0.25;
 }
 
 void fragment() {
@@ -66,17 +76,19 @@ void fragment() {
 	// Rising noise eats the outline: more at the top, so tongues curl up and break off
 	float n = vnoise(vec2(p.x * 2.6 + seed, p.y * 2.8 - tm * 1.9)) * 0.65
 			+ vnoise(vec2(p.x * 5.5 - seed, p.y * 5.0 - tm * 3.1)) * 0.35;
-	float erode = smoothstep(0.0, 0.85, p.y);
-	float field = shape(p, mix(0.95, 0.7, ears)) + 0.2 - n * (0.35 + 1.0 * erode);
+	float erode = smoothstep(0.0, 0.85, p.y) * (1.0 - 0.45 * ears);  // with ears, a calmer head
+	float field = shape(p, mix(0.95, 0.66, ears)) + 0.2 - n * (0.35 + 1.0 * erode);
+	float ear_field = -1.0;
 	if (ears > 0.0) {  // the ears erode less, so they keep their outline
-		float ear_field = ear_shape(p) + 0.15 - n * 0.3;
-		field = mix(field, max(field, ear_field), ears);
+		ear_field = ear_shape(p) - n * 0.12;
+		field = mix(field, smooth_max(field, ear_field, 0.08), ears);
 	}
 
 	// Inner layers: same field, higher thresholds, pulled down toward the base
 	float aa = fwidth(field) * 1.2;
 	float outer = smoothstep(0.0, aa, field);
 	float mid = smoothstep(0.2, 0.2 + aa, field - p.y * 0.2);
+	mid = max(mid, smoothstep(0.18, 0.18 + aa, ear_field) * ears);  // the ears' inside: her colour, not just the rim
 	float heart = smoothstep(0.48, 0.48 + aa, field - p.y * 0.45);
 
 	// Kept darker than the "true" colour: the tonemapper washes bright colours toward white

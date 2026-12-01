@@ -10,7 +10,7 @@ Piece together five memories, one on each side of the water.
 
 ## Play
 
-- On itch.io: *(link coming soon)*
+- On itch.io: https://ashenfor.itch.io/two-shores
 - From source: install [Godot 4.7](https://godotengine.org/download) (standard version), open `project.godot`, press F5.
 
 ## Controls
